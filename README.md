@@ -2,6 +2,8 @@
 
 <img src="images/bench.svg" width="360" alt="A circuit board, a handheld radio, a calibration cube, and a soldering iron on a cutting mat">
 
+### I'll finish it ~~someday~~ Wednesday.
+
 **Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish "someday."**
 
 Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month at Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana.

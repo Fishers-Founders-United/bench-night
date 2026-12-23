@@ -5,6 +5,7 @@ Every image here is an SVG: plain text that any AI, or any text editor, can chan
 | File | Used for |
 |---|---|
 | [`bench.svg`](bench.svg) | The drawing on the web page and the README |
+| [`scribble.svg`](scribble.svg) | The scribble through "someday" in the tagline |
 | [`logo.svg`](logo.svg) | The icon in the browser tab |
 
 ## Change one with AI

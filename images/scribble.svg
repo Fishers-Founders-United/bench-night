@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" preserveAspectRatio="none">
+  <title>A hand-drawn yellow scribble</title>
+  <!-- Sits on top of the word "someday" in the web page tagline. It stretches to fit the word. -->
+  <path id="scribble" fill="none" stroke="#f3d35c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+        d="M4 36C40 24 120 18 194 22C140 26 60 32 10 44C70 34 140 30 197 34C150 38 90 42 34 50"/>
+</svg>
