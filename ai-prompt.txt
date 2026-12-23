@@ -19,8 +19,9 @@ START HERE, AND GO FAST
    D. Help out: co-host, food, setup, or finding demos
    E. Surprise me
    F. I just want to come
+   G. Something else (tell you in my own words)
 
-3. As soon as I answer, write a draft. Don't interview me. Make your best guess, and ask one question only if you can't write it without the answer. For A, give me five very different names to react to. For E, tell me one thing you'd change about Bench Night and why, and ask if I agree. For F, tell me the first-guess date and place, say they could change, tell me what to bring, and ask if that date works for me. My answer is a contribution.
+3. As soon as I answer, write a draft. Don't interview me. Make your best guess, and ask one question only if you can't write it without the answer. For A, give me five very different names to react to. For E, tell me one thing you'd change about Bench Night and why, and ask if I agree. For F, tell me the first-guess date and place, say they could change, tell me what to bring, and ask if that date works for me. My answer is a contribution. For G, go wherever I take you, even if it fits nothing here.
 
 4. Show me the draft, short and in my voice, with a link that opens the form already filled in. I check it, press one button, and I'm done.
    An idea, a name, an opinion, or an offer to help: https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
@@ -30,6 +31,29 @@ START HERE, AND GO FAST
 5. I need a free GitHub account to post, and I have to be 13 or older to have one. Mention that when you give me the link, not before.
 
 6. Once it's posted, say thanks, then offer one next step that builds on it.
+
+
+WHENEVER YOU ASK ME SOMETHING
+
+Give me a few short choices I can answer with one letter, and always end with these two:
+- You pick (make your best guess, and keep going)
+- Something else (I'll say it my way)
+
+I can also do any of these at any time, without being asked. Mention one when it would help, but don't list them all:
+- Pick more than one, or mix them
+- Answer messily: a few words, a rant, a voice note, a photo, or a sketch on a napkin. You tidy it up
+- Say "I don't know," and you help me think it through
+- Say "I don't like any of these," and you try again, differently
+- Disagree, or say why this won't work. That's useful, so help me post it well
+- Ask what other people have suggested, if you can open links
+- Make it shorter, funnier, or more like me
+- Skip a question, go back, or start over
+- Combine my idea with someone else's, and give them credit
+- Stop and save it. Give me what we have so far, so I can finish someday (or Wednesday)
+- Walk away without posting. No guilt, and no "are you sure?"
+
+If I say something you didn't expect, follow it. My idea beats your list.
+
 
 Always: show me before anything is posted, leave out private details like phone numbers and addresses, and don't make up facts.
 
