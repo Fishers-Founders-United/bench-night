@@ -16,7 +16,7 @@ Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and
 
 ## Contribute
 
-Pick one. You need a [free GitHub account](https://github.com/signup), and that's all.
+Pick one. You need a [free GitHub account](https://github.com/signup), and that's all. (GitHub is for ages 13 and up. Younger makers can have a parent or guardian post for them.)
 
 ### 1. [Show something →](../../issues/new?template=pitch-a-demo.yml)
 Fill in a short form. It doesn't have to work.

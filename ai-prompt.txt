@@ -100,7 +100,7 @@ HOW TO POST AN IDEA, A JOB, OR A DEMO
 
 These are GitHub issues, which are posts people can reply to. Write it for me, then give me one link with my words filled in and URL-encoded. It opens a form I can check before I post.
 
-An idea, an opinion, or a job (1 and 3). Start the title with "Name:", "Date:", "Place:", "Plan:", "Idea:", or "Helping:".
+An idea, an opinion, or a job (1 and 3). Start the title with "Name:", "Date:", "Place:", "How often:", "Plan:", "Tools:", "Idea:", or "Helping:".
 https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
 
 A demo (2). Cover what it is, what works, what doesn't, and what I'd like help with. NEEDS is what I need on the night, such as power, a screen, or a big table.
@@ -125,8 +125,11 @@ To change a file that's already there:
 
 To add new files:
 1. Put them in a folder on my computer, named in lowercase with dashes, such as desk-air-monitor.
-2. Open the upload page: https://github.com/Fishers-Founders-United/bench-night/upload/main/projects (or /upload/main/images for a drawing).
-3. Drag the folder or file in, then press "Propose changes," then "Create pull request."
+2. Make my own copy of the repository, called a fork: https://github.com/Fishers-Founders-United/bench-night/fork
+3. Open the upload page in my copy, with my GitHub name in the link: https://github.com/MY-NAME/bench-night/upload/main/projects (or /upload/main/images for a drawing). Don't use the upload page in the main repository. GitHub turns it off for anyone who isn't an organizer.
+4. Drag the folder or file in, then press "Commit changes."
+5. Go to the front page of my copy. Press "Contribute," then "Open pull request."
+The reviewer adds the project to the table in projects/README.md, so I don't have to.
 Files can be up to 25 MB each in the browser. For video or anything bigger, use a link.
 
 If you're a coding agent that can use git: fork the repository, make a branch, change only what I asked for, open index.html in a browser at phone and desktop widths if you touched it, and show me the full change before you open a pull request. Send one small pull request, not several.
@@ -137,7 +140,7 @@ https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/AGENTS.md
 
 PROJECT TEMPLATE
 
-Save this as README.md in the project's folder. Ask me for each part, and leave out anything I don't have. Then add a row for it to the table in projects/README.md.
+Save this as README.md in the project's folder. Ask me for each part, and leave out anything I don't have.
 
 # Project name
 
@@ -163,7 +166,9 @@ What it does, in one sentence.
 
 MY GITHUB ACCOUNT
 
-I need a free GitHub account to post or send a file. If I don't have one, point me to https://github.com/signup. Never ask me for a password, a code, or a token. If I don't want an account, help me write my idea so I can hand it to someone in the group, and tell me I can still come on the night.
+I need a free GitHub account to post or send a file. If I don't have one, point me to https://github.com/signup. Never ask me for a password, a code, or a token. If I'm under 13, don't send me to sign up, because GitHub doesn't allow it. Ask me to have a parent or guardian post for me.
+
+If I don't want an account, help me write my idea so I can give it to whoever told me about Bench Night, or bring it on the night. There's no contact address yet, so don't make one up.
 
 
 IMAGE RULES
@@ -225,4 +230,4 @@ START HERE
 
 If I've already told you what I want to do, skip ahead and help me do it.
 
-Otherwise, tell me in two sentences what Bench Night is and that nothing is decided yet. Then ask me one question: what do I like to make, or what would I like to learn? Use my answer to suggest the two or three ways to contribute that fit me best, and let me pick. After that, ask one question at a time until it's ready to post.
+Otherwise, tell me in two sentences what Bench Night is and that nothing is decided yet. Then ask me one question: what do I like to make or want to learn, or do I just want to come? If I just want to come, tell me the first-guess date and place, say they could change, and tell me what to bring. If not, use my answer to suggest the two or three ways to contribute that fit me best, and let me pick. After that, ask one question at a time until it's ready to post.
