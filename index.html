@@ -35,6 +35,14 @@ h1{font-size:clamp(4.5rem,13vw,9.5rem);color:var(--line)}
 .topics{margin:0 0 2rem;max-width:34em;color:var(--soft)}
 .bench{width:100%;height:auto;display:block}
 
+.menu{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding-top:1.25rem}
+.menu a{padding:.5rem 0;font-weight:600;text-decoration:none}
+.menu a:hover{color:var(--line);text-decoration:underline}
+.anchor{color:var(--mat);opacity:.45;text-decoration:none;font-size:.7em;padding:0 .25em}
+.anchor:hover,.anchor:focus-visible{opacity:1}
+[id]{scroll-margin-top:1.5rem}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
 /* Masking-tape label */
 .next{display:inline-block;background:var(--tape);color:var(--ink);padding:1rem 1.5rem 1.1rem;max-width:100%}
 .next{max-width:31rem}.next p{margin:0}.next p+p{margin-top:.4rem}
@@ -63,7 +71,7 @@ h2{font-size:clamp(2.25rem,5vw,3.25rem);margin-bottom:1.5rem}
 .bar span{color:var(--soft)}
 .bar button{font:600 1rem/1 Barlow,system-ui,sans-serif;padding:.8rem 1.1rem;border:0;background:var(--line);color:var(--ink);cursor:pointer}
 .bar button:hover{background:#fff}
-.prompt pre{margin:0;padding:1.25rem;max-height:26rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:.9rem/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.prompt pre{margin:0;padding:1.25rem;height:26rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:.9rem/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .prompt :focus-visible{outline-color:var(--line);outline-offset:-3px}
 .improve{margin:1rem 0 0}
 footer{background:var(--mat-deep);color:var(--soft);padding-block:2rem}
@@ -74,6 +82,14 @@ footer p{margin:0 0 .35rem}
 <body>
 <header class="mat">
  <div class="ruler" aria-hidden="true"></div>
+ <nav class="wrap menu" aria-label="Sections">
+  <a href="#collab">Let's collab</a>
+  <a href="#plan">The night</a>
+  <a href="#projects">Projects</a>
+  <a href="#ai">AI prompt</a>
+  <a href="#first">First time?</a>
+  <a href="#help">Help build it</a>
+ </nav>
  <div class="wrap hero">
   <div>
    <h1>Bench Night</h1>
@@ -82,7 +98,7 @@ footer p{margin:0 0 .35rem}
    <p class="topics">Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month in Fishers, Indiana.</p>
 
    <!-- NEXT NIGHT: change the date here, in README.md, and add a file in nights/. When Luma is live, uncomment the RSVP button below. -->
-   <div class="next">
+   <div class="next" id="collab">
     <p class="date">Nothing's decided. Not even the name. Let's collab.</p>
     <p>Bench Night is a working title. Our starting guess is Wednesday, January 27, 2027, 6:30 to 8:30 PM, at Indiana IoT Lab in Fishers. Change our minds.</p>
    </div>
@@ -99,9 +115,10 @@ footer p{margin:0 0 .35rem}
  </div>
 </header>
 
+<!-- Section links (#collab, #plan, #projects, #swapatron, #ai, #first, #help) are shared outside this page. Keep the ids, even if a heading changes. -->
 <main class="wrap">
- <section>
-  <h2>How a night could go</h2>
+ <section id="plan">
+  <h2>How a night could go <a class="anchor" href="#plan" aria-label="Link to this section: How a night could go">#</a></h2>
   <p class="note">A first sketch. Tear it apart.</p>
   <ol class="night">
    <li><time>6:30</time><span><b>Doors open.</b> Put your project on a table. Broken and half finished are welcome.</span></li>
@@ -111,16 +128,16 @@ footer p{margin:0 0 .35rem}
   </ol>
  </section>
 
- <section>
-  <h2>On the bench</h2>
+ <section id="projects">
+  <h2>On the bench <a class="anchor" href="#projects" aria-label="Link to this section: On the bench">#</a></h2>
   <ul class="doors">
-   <li><a href="https://fishers-founders-united.github.io/Swapatron5000/">IoT Swapatron 5000</a><p>A free outdoor swap box that eats spare electronics parts and gives them to whoever needs them next. It isn't built yet, so come help design it.</p></li>
+   <li id="swapatron"><a href="https://fishers-founders-united.github.io/Swapatron5000/">IoT Swapatron 5000</a><p>A free outdoor swap box that eats spare electronics parts and gives them to whoever needs them next. It isn't built yet, so come help design it.</p></li>
    <li><a href="https://github.com/Fishers-Founders-United/bench-night/tree/main/projects">Add your project</a><p>Working, broken, or still an idea.</p></li>
   </ul>
  </section>
 
  <section id="ai">
-  <h2>Let your AI help</h2>
+  <h2>Let your AI help <a class="anchor" href="#ai" aria-label="Link to this section: Let your AI help">#</a></h2>
   <p class="note">Paste this into any AI assistant. It knows the project, asks what you're into, and helps you post something.</p>
   <div class="prompt">
    <div class="bar"><span>ai-prompt.txt</span><button type="button" id="copy" hidden>Copy the prompt</button></div>
@@ -131,13 +148,13 @@ footer p{margin:0 0 .35rem}
 
  <section class="two">
   <div class="first" id="first">
-   <h2>First time?</h2>
+   <h2>First time? <a class="anchor" href="#first" aria-label="Link to this section: First time?">#</a></h2>
    <p>Come with a project or come with questions. You don't need experience, a membership, or a GitHub account.</p>
    <p><b>Bring:</b> anything you're working on, plus its power supply.</p>
    <p><b>Kids:</b> welcome with a parent or guardian who stays with them.</p>
   </div>
-  <div>
-   <h2>Let's build it together</h2>
+  <div id="help">
+   <h2>Let's build it together <a class="anchor" href="#help" aria-label="Link to this section: Let's build it together">#</a></h2>
    <ul class="doors">
     <li><a href="https://github.com/Fishers-Founders-United/bench-night#help-make-it-a-monthly-thing">Help make it a monthly thing</a></li>
     <li><a href="https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch-a-demo.yml">Offer something to show</a></li>

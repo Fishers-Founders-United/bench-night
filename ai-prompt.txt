@@ -91,6 +91,10 @@ fonts/              Barlow and Barlow Condensed, for the web page
 
 How the web page works: it's plain HTML, CSS, and a few lines of JavaScript. There's nothing to install and no build step. GitHub Pages publishes the main branch, and changes show up a minute or two after they're accepted. Use full https links to GitHub pages in index.html, and relative links for images and fonts.
 
+Links to each part of the web page, for sharing. Add one to the end of https://fishers-founders-united.github.io/bench-night/
+#collab (nothing's decided, come help), #plan (how a night could go), #projects, #swapatron, #ai (this prompt), #first (first time?), #help (ways to help)
+Keep these ids if you edit the page, even if a heading changes.
+
 
 HOW TO POST AN IDEA, A JOB, OR A DEMO
 
