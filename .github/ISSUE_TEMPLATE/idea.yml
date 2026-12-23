@@ -1,0 +1,21 @@
+name: Share an idea
+description: A theme, a hands-on activity, or something to change.
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's the idea?
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Could you help make it happen?
+      options:
+        - "Yes, I'd lead it"
+        - "Yes, I'd help"
+        - "Just the idea"
+    validations:
+      required: true

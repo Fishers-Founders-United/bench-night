@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bench Night: a monthly night for people who make things, Fishers, Indiana</title>
+<meta name="description" content="Bring what you're building. Electronics, 3D printing, AI, radio, and science, once a month in Fishers, Indiana.">
+<meta property="og:title" content="Bench Night">
+<meta property="og:description" content="Bring what you're building. Once a month in Fishers, Indiana.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230f4a40'/%3E%3Cpath d='M5 11h22M8 11v13M24 11v13' stroke='%23f3d35c' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:800;src:url(assets/barlow-condensed-800.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(assets/barlow-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(assets/barlow-600.woff2) format("woff2");font-display:swap}
+:root{--mat:#0f4a40;--mat-deep:#0a372f;--line:#f3d35c;--tape:#efe3bd;--ink:#14231f;--paper:#f4f6f3;--rule:#c5cfca;--soft:#cfe0da}
+*{box-sizing:border-box}
+body{margin:0;font:400 1.0625rem/1.6 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:.95;margin:0;text-wrap:balance}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--line);outline-offset:3px}
+main :focus-visible{outline-color:var(--mat)}
+.wrap{width:min(70rem,100% - 2.5rem);margin-inline:auto}
+
+/* The cutting mat */
+.mat{color:#fff;background-color:var(--mat);
+ background-image:linear-gradient(#f3d35c38 1px,transparent 1px),linear-gradient(90deg,#f3d35c38 1px,transparent 1px),linear-gradient(#f3d35c14 1px,transparent 1px),linear-gradient(90deg,#f3d35c14 1px,transparent 1px);
+ background-size:100px 100px,100px 100px,20px 20px,20px 20px}
+.ruler{height:22px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 100px) 0 0/auto 22px repeat-x,repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 20px) 0 0/auto 10px repeat-x;border-top:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem 3rem;align-items:center;padding-block:4rem 4.5rem}
+h1{font-size:clamp(4.5rem,13vw,9.5rem);color:var(--line)}
+.lead{font-size:1.375rem;line-height:1.4;margin:1.25rem 0 2rem;max-width:26em}
+.bench{width:100%;height:auto;display:block}
+
+/* Masking-tape label */
+.next{display:inline-block;background:var(--tape);color:var(--ink);padding:1rem 1.5rem 1.1rem;max-width:100%}
+.next p{margin:0}
+.next .date{font:800 2rem/1.1 "Barlow Condensed","Arial Narrow",sans-serif}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.75rem 1.25rem;font-weight:600;text-decoration:none;border:2px solid var(--line);color:var(--line);background:var(--mat)}
+.btn.main{background:var(--line);color:var(--ink)}
+.btn:hover{background:#fff;border-color:#fff;color:var(--ink)}
+
+main{padding-block:4.5rem}
+section+section{margin-top:4.5rem}
+h2{font-size:clamp(2.25rem,5vw,3.25rem);margin-bottom:1.5rem}
+.night{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.night li{display:grid;grid-template-columns:6rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
+.night time{font:800 1.75rem/1.1 "Barlow Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}
+.night b,.first b{font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem 4rem}
+.two p{margin:0 0 1rem;max-width:36em}
+.doors{display:grid;gap:0;margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.doors a{display:block;padding:.85rem 0;border-bottom:1px solid var(--rule);font-weight:600}
+.doors a:hover{color:var(--mat);text-decoration-thickness:2px}
+footer{background:var(--mat-deep);color:var(--soft);padding-block:2rem}
+footer p{margin:0 0 .35rem}
+@media(max-width:52rem){.hero,.two{grid-template-columns:1fr}.hero{padding-block:2.5rem 3rem}.bench{max-width:30rem}.night li{grid-template-columns:4.25rem 1fr}}
+</style>
+</head>
+<body>
+<header class="mat">
+ <div class="ruler" aria-hidden="true"></div>
+ <div class="wrap hero">
+  <div>
+   <h1>Bench Night</h1>
+   <p class="lead">Bring what you're building. One night a month in Fishers, Indiana for electronics, 3D printing, AI, radio, and science.</p>
+
+   <!-- NEXT NIGHT: change the date, time, and status here. When Luma is live, add the RSVP button below. -->
+   <div class="next">
+    <p class="date">Wed, January 27, 2027</p>
+    <p>6:30 to 8:30 PM, Indiana IoT Lab<br>9059 Technology Lane, Fishers</p>
+    <p><b>Proposed date.</b> RSVP opens once it's confirmed.</p>
+   </div>
+   <div class="acts">
+    <!-- <a class="btn main" href="LUMA-LINK">RSVP</a> -->
+    <a class="btn main" href="https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch-a-demo.yml">Pitch a demo</a>
+    <a class="btn" href="#first">First time?</a>
+   </div>
+   <!-- END NEXT NIGHT -->
+  </div>
+
+  <svg class="bench" viewBox="0 0 520 440" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="Line drawing of a circuit board, a handheld radio, a calibration cube, and a soldering iron laid out on a cutting mat">
+   <g fill="#0a372f">
+    <g transform="rotate(-7 170 130)">
+     <rect x="50" y="50" width="240" height="150" rx="8"/>
+     <rect x="125" y="88" width="78" height="72" stroke="#f3d35c"/>
+     <path fill="none" stroke="#f3d35c" d="M138 88V76M154 88V76M172 88V76M190 88V76M138 160v12M154 160v12M172 160v12M190 160v12M125 106h-26v-22M125 124H84M125 142H99v24M203 106h28V86M203 124h40M203 142h28v26"/>
+     <rect x="36" y="108" width="32" height="34"/>
+     <circle cx="68" cy="68" r="6"/><circle cx="272" cy="68" r="6"/><circle cx="68" cy="182" r="6"/><circle cx="272" cy="182" r="6"/>
+    </g>
+    <g transform="rotate(9 420 220)">
+     <path d="M388 128V20a8 8 0 0 1 16 0v108"/>
+     <rect x="436" y="108" width="26" height="22"/>
+     <rect x="372" y="128" width="104" height="216" rx="12"/>
+     <rect x="388" y="146" width="72" height="44" stroke="#f3d35c"/>
+     <path fill="none" d="M392 212h64M392 226h64"/>
+     <path fill="none" stroke-width="9" d="M397 254h.1M424 254h.1M451 254h.1M397 280h.1M424 280h.1M451 280h.1M397 306h.1M424 306h.1M451 306h.1"/>
+    </g>
+    <g>
+     <path d="M70 296l66-32 66 32v76l-66 34-66-34z"/>
+     <path fill="none" d="M70 296l66 33 66-33M136 329v77"/>
+     <path fill="none" stroke="#f3d35c" d="M88 330l30 34M118 344l-30 6M154 344l14 14 16-28M168 358v16"/>
+    </g>
+    <g transform="rotate(-24 300 330)">
+     <path d="M218 322h84v18h-84a9 9 0 0 1 0-18z"/>
+     <rect x="302" y="316" width="16" height="30" rx="3"/>
+     <path d="M318 325h58l26 6-26 6h-58z" stroke="#f3d35c"/>
+    </g>
+   </g>
+  </svg>
+ </div>
+</header>
+
+<main class="wrap">
+ <section>
+  <h2>How the night runs</h2>
+  <ol class="night">
+   <li><time>6:30</time><span><b>Doors open.</b> Put your project on a table. Broken and half finished are welcome.</span></li>
+   <li><time>7:00</time><span><b>Three demos.</b> Five minutes each, then questions at the bench.</span></li>
+   <li><time>7:20</time><span><b>Hands on.</b> One activity everyone can try.</span></li>
+   <li><time>8:10</time><span><b>Pick next month.</b> The room chooses the theme and who's showing.</span></li>
+  </ol>
+ </section>
+
+ <section class="two">
+  <div class="first" id="first">
+   <h2>First time?</h2>
+   <p>Come with a project or come with questions. You don't need experience, a membership, or a GitHub account.</p>
+   <p><b>Bring:</b> anything you're working on, plus its power supply.</p>
+   <p><b>Kids:</b> welcome with a parent or guardian who stays with them.</p>
+  </div>
+  <div>
+   <h2>Between nights</h2>
+   <ul class="doors">
+    <li><a href="https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml">Suggest a theme or activity</a></li>
+    <li><a href="https://github.com/Fishers-Founders-United/bench-night/issues/new?template=lend-a-hand.yml">Help run a night</a></li>
+    <li><a href="https://github.com/Fishers-Founders-United/bench-night/tree/main/projects">See or share project files</a></li>
+    <li><a href="https://github.com/Fishers-Founders-United/bench-night/tree/main/decisions">Read how things get decided</a></li>
+   </ul>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">
+ <p>Bench Night is run by volunteers through <a href="https://github.com/Fishers-Founders-United">Fishers Founders United</a>.</p>
+ <p><a href="https://github.com/Fishers-Founders-United/bench-night">Everything here is on GitHub</a>, and you can change it. <a href="https://github.com/Fishers-Founders-United/bench-night/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a></p>
+</div></footer>
+</body>
+</html>

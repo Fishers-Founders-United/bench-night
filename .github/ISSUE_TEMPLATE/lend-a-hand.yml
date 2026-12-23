@@ -1,0 +1,23 @@
+name: Offer a hand
+description: Co-host, find demos, set up, or bring food.
+title: "Helping: "
+labels: ["volunteer"]
+body:
+  - type: markdown
+    attributes:
+      value: This post is public. Please don't include a phone number, address, or email.
+  - type: checkboxes
+    id: jobs
+    attributes:
+      label: What could you help with?
+      options:
+        - label: Co-hosting through March
+        - label: Finding demos
+        - label: Running a hands-on activity
+        - label: Setup or cleanup
+        - label: Food
+        - label: Photos and recaps
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else?

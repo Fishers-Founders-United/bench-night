@@ -1,0 +1,44 @@
+name: Pitch a demo
+description: Show something for five minutes. It doesn't have to be finished.
+title: "Demo: "
+labels: ["demo"]
+body:
+  - type: markdown
+    attributes:
+      value: This post is public. Please don't include a phone number, address, or email.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to show?
+      placeholder: A soil sensor that texts me when the tomatoes are thirsty.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's the closest fit?
+      options:
+        - Electronics or IoT
+        - 3D printing or fabrication
+        - AI or software
+        - Radio
+        - Science
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: Which night?
+      options:
+        - January
+        - February
+        - March
+        - Any of them
+    validations:
+      required: true
+  - type: input
+    id: needs
+    attributes:
+      label: What do you need from us?
+      placeholder: Power, a screen, a big table, nothing
