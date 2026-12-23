@@ -1,6 +1,6 @@
 # Decisions
 
-**Nothing is decided yet.** Everything below is open. The guesses are only there to react to.
+**Nothing is decided yet, and everything is fair game.** That includes anything not on this list. The guesses are only there to react to.
 
 | Question | Our first guess | Weigh in |
 |---|---|---|
@@ -9,6 +9,8 @@
 | Where? | Indiana IoT Lab, 9059 Technology Lane, Fishers | [Suggest a place](../../issues/new?template=idea.yml&title=Place:%20) |
 | How often? | Monthly. Try three, then see | [Say what you think](../../issues/new?template=idea.yml&title=How%20often:%20) |
 | What happens on the night? | [This sketch](nights/first-night.md) | [Change it](../../issues/new?template=idea.yml&title=Plan:%20) |
+| How does it look? | Green cutting mat, yellow, and white, with the Barlow font | [Redesign it](../../issues/new?template=idea.yml&title=Look:%20) |
+| What's the tagline? | I'll finish it ~~someday~~ Wednesday. | [Suggest a tagline](../../issues/new?template=idea.yml&title=Tagline:%20) |
 | Where do we talk and sign up? | Luma for RSVPs, GitHub for the rest, and no chat server yet | [Suggest something else](../../issues/new?template=idea.yml&title=Tools:%20) |
 
 ## How something gets decided

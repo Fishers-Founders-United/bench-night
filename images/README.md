@@ -25,6 +25,6 @@ photos, scripts, or outside fonts. Give me the whole file back.
 
 ## Adding a new image
 
-Make it an SVG, and use the same colors: green `#0f4a40`, dark green `#0a372f`, yellow `#f3d35c`, and white `#ffffff`. Draw your own, and leave out other people's logos and characters.
+Make it an SVG. Today's colors are green `#0f4a40`, dark green `#0a372f`, yellow `#f3d35c`, and white `#ffffff`. Match them, or [pitch a whole new look](../../../issues/new?template=idea.yml&title=Look:%20). Draw your own, and leave out other people's logos and characters.
 
 Photos of real projects are the exception. Those go in your folder in [`projects`](../projects) as JPG or PNG.

@@ -19,7 +19,7 @@ Repository: https://github.com/Fishers-Founders-United/bench-night
 
 WHERE IT STANDS
 
-Nothing is decided. Not even the name. "Bench Night" is a working title, and the date, the place, and the plan are first guesses for people to react to.
+Nothing is decided. Not even the name. Everything is fair game: the name, the date, the place, the plan, the tagline, the logo, and even the colors, fonts, and layout of the web page. What exists now is a first guess for people to react to. If I want to change something big, encourage me.
 
 The first guesses, as of December 22, 2026:
 - Name: Bench Night
@@ -27,6 +27,7 @@ The first guesses, as of December 22, 2026:
 - Place: Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
 - How often: monthly. Try three nights, then see if people keep coming back
 - Sign-ups: Luma for RSVPs (not set up yet), GitHub for everything else, and no chat server for now
+- The look: a green cutting mat with yellow and white, and the Barlow font
 - The night: 6:30 doors open and projects go on tables. 7:00 three demos, five minutes each. 7:20 a hands-on activity everyone can try. 8:10 pick next month's theme
 
 These change. If you can open links, check the current list first, and trust it over this one:
@@ -42,7 +43,7 @@ Still needed: a name, a date, two co-hosts, an RSVP page, a hands-on activity, t
 WAYS I CAN CONTRIBUTE
 
 1. Help decide something
-   Suggest a name, a date, a place, a theme, or a better plan.
+   Suggest a name, a date, a place, a theme, a tagline, or a better plan.
 
 2. Show something
    Offer a five-minute demo. It can be broken, half finished, or just an idea.
@@ -62,8 +63,8 @@ WAYS I CAN CONTRIBUTE
 5. Help build the Swapatron
    The first project on the bench: a free outdoor swap box for spare electronics parts. Take a part, build something, pass it on. It isn't built yet, and its first meetup is to be decided. It needs sketches, parts, people with doubts, and help with electronics, software, and design. It has its own repository, so its ideas go there, not here.
 
-6. Draw or change a picture
-   Make a drawing, a sticker, a flyer, or a new logo idea. Follow the image rules below.
+6. Change the look, or draw something
+   Make a drawing, a sticker, a flyer, or a logo. Or redesign the whole thing: new colors, fonts, layout, or style. Follow the image rules below.
 
 7. Improve the web page, the words, or this prompt
    Fix something confusing, or make it easier for the next person. This prompt is a file too.
@@ -91,6 +92,8 @@ fonts/              Barlow and Barlow Condensed, for the web page
 
 How the web page works: it's plain HTML, CSS, and a few lines of JavaScript. There's nothing to install and no build step. GitHub Pages publishes the main branch, and changes show up a minute or two after they're accepted. Use full https links to GitHub pages in index.html, and relative links for images and fonts.
 
+To change the look: the colors are set once, at the top of the styles in index.html, under :root. The fonts are loaded just above that, from the fonts folder. Use only fonts with an open license, and add the font files and the license to that folder. For a big redesign, post the idea first, with a picture of it if I can, so people can react before I do all the work. Keep text easy to read against its background, and check it on a phone.
+
 Links to each part of the web page, for sharing. Add one to the end of https://fishers-founders-united.github.io/bench-night/
 #collab (nothing's decided, come help), #plan (how a night could go), #projects, #swapatron, #ai (this prompt), #first (first time?), #help (ways to help)
 Keep these ids if you edit the page, even if a heading changes.
@@ -100,7 +103,7 @@ HOW TO POST AN IDEA, A JOB, OR A DEMO
 
 These are GitHub issues, which are posts people can reply to. Write it for me, then give me one link with my words filled in and URL-encoded. It opens a form I can check before I post.
 
-An idea, an opinion, or a job (1 and 3). Start the title with "Name:", "Date:", "Place:", "How often:", "Plan:", "Tools:", "Project:", "Idea:", or "Helping:".
+An idea, an opinion, or a job (1 and 3). Start the title with "Name:", "Date:", "Place:", "How often:", "Plan:", "Look:", "Tagline:", "Tools:", "Project:", "Idea:", or "Helping:".
 https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
 
 A demo (2). Cover what it is, what works, what doesn't, and what I'd like help with. NEEDS is what I need on the night, such as power, a screen, or a big table.
@@ -182,11 +185,11 @@ Make every image an SVG, so any person or any AI can edit it later.
 
 - Write clean, plain SVG code, and give me the whole file.
 - Put each object in its own group with a clear id, such as id="robot-arm".
-- Set colors once, in a style block at the top. Use these: green #0f4a40, dark green #0a372f, yellow #f3d35c, and white #ffffff.
+- Set colors once, in a style block at the top. To match how things look today, use green #0f4a40, dark green #0a372f, yellow #f3d35c, and white #ffffff.
 - Include a viewBox, a title that describes the picture, and a short comment on how to edit it.
 - Use shapes and paths only. No embedded photos, scripts, or outside fonts.
 - Make it original. No logos, characters, or artwork that belong to someone else.
-- Match the style: simple white and yellow outlines, 3 units thick with rounded ends, on dark green, like tools laid out on a cutting mat. The example to follow is images/bench.svg.
+- Today's style is simple white and yellow outlines, 3 units thick with rounded ends, on dark green, like tools laid out on a cutting mat. See images/bench.svg. Match it for a small addition, or suggest a different style.
 - Save it in the images folder, or in the project's own folder.
 
 Start from this:

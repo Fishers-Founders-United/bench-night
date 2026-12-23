@@ -10,9 +10,9 @@ Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and
 
 ## Nothing's decided. Not even the name. Let's collab.
 
-"Bench Night" is a working title. The date, the place, and the plan are first guesses, put here so there's something to argue with.
+**Everything is fair game.** The name, the date, the place, the plan, the tagline, the logo, and even the colors and fonts on the web page. What's here is a first guess, so there's something to argue with.
 
-**[Suggest a name](../../issues/new?template=idea.yml&title=Name:%20)** · **[Pick a date](../../issues/new?template=idea.yml&title=Date:%20)** · **[Share an idea](../../issues/new?template=idea.yml&title=Idea:%20)** · [See everything that's open](DECISIONS.md)
+**[Suggest a name](../../issues/new?template=idea.yml&title=Name:%20)** · **[Pick a date](../../issues/new?template=idea.yml&title=Date:%20)** · **[Redesign the page](../../issues/new?template=idea.yml&title=Look:%20)** · **[Share an idea](../../issues/new?template=idea.yml&title=Idea:%20)** · [See everything that's open](DECISIONS.md)
 
 ## Contribute
 
