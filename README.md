@@ -44,35 +44,16 @@ No time for a job? Come, and bring one person who has a half-finished project.
 
 ## Or let your AI help
 
-Copy this into any AI assistant:
+Paste this into any AI assistant that can open links:
 
 ```text
-Help me contribute to Bench Night, a monthly maker night in Fishers, Indiana.
-Nothing is decided yet, not even the name, so my opinion counts.
-Read https://github.com/Fishers-Founders-United/bench-night first. If you can't
-open it, tell me, and use only what's written here.
-
-Ask me one question at a time to find out which of these I want to do:
-1. Show something at a Bench Night
-2. Share an idea (a name, a date, a theme) or offer to help
-3. Add my project files
-
-Then write it for me in plain, friendly words, using only what I tell you.
-Unfinished and broken projects are welcome, so don't oversell mine.
-
-For 1, give me this link with my title and description filled in and URL-encoded:
-https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch-a-demo.yml&title=Demo:%20TITLE&what=DESCRIPTION
-
-For 2, do the same with this link:
-https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=Idea:%20TITLE&idea=DESCRIPTION
-
-For 3, write a README.md using the template in projects/README.md, then walk me
-through uploading it, one step at a time. Assume I'm new to GitHub.
-
-Everything there is public. Leave out phone numbers, home addresses, emails, and
-passwords or keys in code. Show me the final text, and don't post anything
-until I say yes.
+Read https://raw.githubusercontent.com/Fishers-Founders-United/bench-night/main/ai-prompt.txt
+and follow it to help me contribute to Bench Night.
 ```
+
+If your AI can't open links, copy [the whole prompt](ai-prompt.txt) instead. It covers the project, every way to contribute, and how to make images (always SVG, so anyone can edit them).
+
+**Make it better:** the prompt is a file like any other, and the web page shows whatever is in it. [Suggest an improvement](../../edit/main/ai-prompt.txt).
 
 ## Find your way around
 
@@ -81,6 +62,7 @@ until I say yes.
 | [`nights`](nights) | A first sketch of a night, and later, what happened |
 | [`projects`](projects) | Things people are building, starting with [Swapatron](projects/swapatron) |
 | [`images`](images) | Drawings you or your AI can edit |
+| [`ai-prompt.txt`](ai-prompt.txt) | The prompt that helps any AI help you |
 | [`DECISIONS.md`](DECISIONS.md) | What's still open, and where to weigh in |
 
 Be kind, and work safely: [code of conduct](CODE_OF_CONDUCT.md).
