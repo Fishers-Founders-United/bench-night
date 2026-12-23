@@ -1,17 +1,37 @@
 # Projects
 
-Shown something at a Bench Night? Leave the files here so someone else can build it.
+**No projects yet. Yours could be first.**
 
-1. Make a folder named after your project, such as `projects/desk-air-monitor/`.
-2. Copy in [the template](_template/README.md) and fill it in.
-3. Add your files, or just link to where they already live.
+## Add yours
 
-**File sizes:** GitHub's website takes files up to 25 MB each. For video or anything bigger, add a link instead.
+1. Copy the template below into a file named `README.md` on your computer, and fill it in.
+2. Put it in a folder named after your project, along with your files.
+3. [Open the upload page](../../../upload/main/projects), and drag the folder in.
+4. Press **Propose changes**, then **Create pull request**. Someone will check it and add it.
 
-**Your work stays yours.** Name a license in your project's README. If you don't, the repo's [MIT License](../LICENSE) applies. Only add files you have the right to share.
+Files can be up to 25 MB each. For video or anything bigger, put a link in your README.
 
-## The shelf
+Only add files you have the right to share. If you don't name a license, the [MIT License](../LICENSE) applies.
 
-| Project | Made by | Shown |
-|---|---|---|
-| *Yours could be first* | | |
+## Template
+
+```markdown
+# Project name
+
+What it does, in one sentence.
+
+- Made by:
+- Shown at:
+- License:
+
+## Parts
+
+-
+
+## How to build it
+
+1.
+
+## What went wrong
+
+```

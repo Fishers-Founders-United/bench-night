@@ -1,21 +1,12 @@
-name: Share an idea
-description: A theme, a hands-on activity, or something to change.
+name: Share an idea or offer to help
+description: A theme, an activity, food, setup, co-hosting, anything.
 title: "Idea: "
 labels: ["idea"]
 body:
   - type: textarea
     id: idea
     attributes:
-      label: What's the idea?
-    validations:
-      required: true
-  - type: dropdown
-    id: help
-    attributes:
-      label: Could you help make it happen?
-      options:
-        - "Yes, I'd lead it"
-        - "Yes, I'd help"
-        - "Just the idea"
+      label: What's on your mind?
+      description: This post is public, so please leave out phone numbers, addresses, and emails.
     validations:
       required: true

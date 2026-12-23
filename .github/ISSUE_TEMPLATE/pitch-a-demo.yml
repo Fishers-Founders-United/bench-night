@@ -1,45 +1,18 @@
-name: Pitch a demo
-description: Show your next big thing, or the whizbang you'll finish someday. Five minutes, and it doesn't have to work.
+name: Show something
+description: Your next big thing, or the whizbang you'll finish someday. Five minutes, and it doesn't have to work.
 title: "Demo: "
 labels: ["demo"]
 body:
-  - type: markdown
-    attributes:
-      value: This post is public. Please don't include a phone number, address, or email.
   - type: textarea
     id: what
     attributes:
       label: What would you like to show?
-      placeholder: A soil sensor that texts me when the tomatoes are thirsty.
-    validations:
-      required: true
-  - type: dropdown
-    id: kind
-    attributes:
-      label: What's the closest fit?
-      options:
-        - Dev boards or Internet of Things
-        - Electronics
-        - 3D printing or fabrication
-        - AI or software
-        - Radio
-        - Science
-        - Something else
-    validations:
-      required: true
-  - type: dropdown
-    id: when
-    attributes:
-      label: Which night?
-      options:
-        - January
-        - February
-        - March
-        - Any of them
+      description: This post is public, so please leave out phone numbers, addresses, and emails.
+      placeholder: A soil sensor that texts me when the tomatoes are thirsty. Someday.
     validations:
       required: true
   - type: input
     id: needs
     attributes:
-      label: What do you need from us?
-      placeholder: Power, a screen, a big table, nothing
+      label: Which month, and what do you need from us? (optional)
+      placeholder: January. A power outlet and a big table

@@ -2,43 +2,62 @@
 
 **Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish "someday."**
 
-Bench Night is a monthly night in Fishers, Indiana for people who make things: dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and any science you can fit on a table.
+Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month at Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana.
 
-> **Status: getting started.** The first night is proposed for Wednesday, January 27, 2027, 6:30 to 8:30 PM, at Indiana IoT Lab, 9059 Technology Lane, Fishers. RSVP opens once the date is confirmed.
+**Next night:** Wednesday, January 27, 2027, 6:30 to 8:30 PM (proposed). [See the plan](nights/2027-01.md).
 
-## What do you want to do?
+You don't need GitHub to come. Just show up.
 
-| I want to... | Go here |
+## Contribute
+
+Pick one. You need a [free GitHub account](https://github.com/signup), and that's all.
+
+### 1. [Show something →](../../issues/new?template=pitch-a-demo.yml)
+Fill in a short form. It doesn't have to work.
+
+### 2. [Share an idea or offer to help →](../../issues/new?template=idea.yml)
+A theme, an activity, food, setup, anything.
+
+### 3. [Add your project files →](projects)
+So someone else can build it.
+
+## Or let your AI help
+
+Copy this into any AI assistant:
+
+```text
+Help me contribute to Bench Night, a monthly maker night in Fishers, Indiana.
+Read https://github.com/Fishers-Founders-United/bench-night first. If you can't
+open it, tell me, and use only what's written here.
+
+Ask me one question at a time to find out which of these I want to do:
+1. Show something at a Bench Night
+2. Share an idea or offer to help
+3. Add my project files
+
+Then write it for me in plain, friendly words, using only what I tell you.
+Unfinished and broken projects are welcome, so don't oversell mine.
+
+For 1, give me this link with my title and description filled in and URL-encoded:
+https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch-a-demo.yml&title=Demo:%20TITLE&what=DESCRIPTION
+
+For 2, do the same with this link:
+https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=Idea:%20TITLE&idea=DESCRIPTION
+
+For 3, write a README.md using the template in projects/README.md, then walk me
+through uploading it, one step at a time. Assume I'm new to GitHub.
+
+Everything there is public. Leave out phone numbers, home addresses, emails, and
+passwords or keys in code. Show me the final text, and don't post anything
+until I say yes.
+```
+
+## Find your way around
+
+| | |
 |---|---|
-| See what's happening next | [The Bench Night page](https://fishers-founders-united.github.io/bench-night/) |
-| Show something at a Bench Night | [Pitch a demo](../../issues/new?template=pitch-a-demo.yml) |
-| Suggest a theme, a tool, or a change | [Share an idea](../../issues/new?template=idea.yml) |
-| Help run the night | [Offer a hand](../../issues/new?template=lend-a-hand.yml) |
-| Post my project files | [Add a project](projects/README.md) |
-| Know why something was decided | [Decisions](decisions/README.md) |
+| [`nights`](nights) | The plan for each night, and what happened |
+| [`projects`](projects) | Files and build notes to borrow from |
+| [`DECISIONS.md`](DECISIONS.md) | What's been decided, and why |
 
-Never used GitHub? You don't need it to come. If you'd like to learn, [start here](CONTRIBUTING.md). It takes about ten minutes.
-
-## How a night runs
-
-| Time | What happens |
-|---|---|
-| 6:30 | Doors open. Put your project on a table |
-| 7:00 | Three demos, five minutes each |
-| 7:20 | One hands-on activity |
-| 8:10 | Pick next month's theme and sign up demos |
-| 8:30 | Close |
-
-## What's in here
-
-- **`events/`** has one folder per night: the plan before, and the recap after
-- **`projects/`** has files and build notes people have shared
-- **`decisions/`** has one short file for each decision, with the reason
-
-**One rule: talk anywhere, but it isn't decided until it's in `decisions/`.**
-
-## The first three
-
-Bench Night starts as a three-month trial. After the third night, whoever is showing up decides whether to continue, change it, or stop. See [decision 1](decisions/0001-three-month-trial.md).
-
-Please read the [code of conduct](CODE_OF_CONDUCT.md). It's short.
+Be kind, and work safely: [code of conduct](CODE_OF_CONDUCT.md).
