@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" role="img" aria-labelledby="title">
+  <title id="title">A circuit board, a handheld radio, a calibration cube, and a soldering iron on a cutting mat</title>
+
+  <!--
+    HOW TO EDIT
+    Each object is its own labeled group: mat, circuit-board, radio, cube, soldering-iron.
+    To move an object, change the numbers in its translate(x y).
+    To add one, copy a group, give it a new id, and draw near 0,0.
+    Colors are set once, in the style block below.
+    Keep it plain SVG: no embedded photos, scripts, or outside fonts.
+  -->
+  <style>
+    .mat     { fill: #0a372f; stroke: #f3d35c; stroke-width: 3 }
+    .grid    { stroke: #f3d35c; stroke-width: 1; opacity: .2 }
+    .outline { fill: #0f4a40; stroke: #ffffff }
+    .accent  { fill: #0f4a40; stroke: #f3d35c }
+    .line    { fill: none; stroke: #ffffff }
+    .wire    { fill: none; stroke: #f3d35c }
+    .key     { fill: #ffffff }
+    .outline, .accent, .line, .wire { stroke-width: 3; stroke-linejoin: round; stroke-linecap: round }
+  </style>
+
+  <g id="mat">
+    <rect class="mat" x="2" y="2" width="556" height="476" rx="14"/>
+    <path class="grid" d="M40 4V476 M100 4V476 M160 4V476 M220 4V476 M280 4V476 M340 4V476 M400 4V476 M460 4V476 M520 4V476"/>
+    <path class="grid" d="M4 60H556 M4 120H556 M4 180H556 M4 240H556 M4 300H556 M4 360H556 M4 420H556"/>
+  </g>
+
+  <g id="circuit-board" transform="translate(66 78) rotate(-7)">
+    <rect class="outline" x="0" y="0" width="240" height="150" rx="8"/>
+    <rect class="outline" x="-14" y="58" width="32" height="34"/>
+    <circle class="outline" cx="18" cy="18" r="6"/>
+    <circle class="outline" cx="222" cy="18" r="6"/>
+    <circle class="outline" cx="18" cy="132" r="6"/>
+    <circle class="outline" cx="222" cy="132" r="6"/>
+    <path class="wire" d="M88 38V26 M104 38V26 M122 38V26 M140 38V26"/>
+    <path class="wire" d="M88 110V122 M104 110V122 M122 110V122 M140 110V122"/>
+    <path class="wire" d="M75 56H49V34 M75 74H34 M75 92H49V116"/>
+    <path class="wire" d="M153 56H181V36 M153 74H193 M153 92H181V118"/>
+    <rect class="accent" x="75" y="38" width="78" height="72"/>
+  </g>
+
+  <g id="radio" transform="translate(412 158) rotate(9)">
+    <path class="outline" d="M16 0V-108A8 8 0 0 1 32 -108V0"/>
+    <rect class="outline" x="64" y="-20" width="26" height="22"/>
+    <rect class="outline" x="0" y="0" width="104" height="216" rx="12"/>
+    <rect class="accent" x="16" y="18" width="72" height="44"/>
+    <path class="line" d="M20 84H84 M20 98H84"/>
+    <g id="radio-keys">
+      <circle class="key" cx="25" cy="126" r="4.5"/><circle class="key" cx="52" cy="126" r="4.5"/><circle class="key" cx="79" cy="126" r="4.5"/>
+      <circle class="key" cx="25" cy="152" r="4.5"/><circle class="key" cx="52" cy="152" r="4.5"/><circle class="key" cx="79" cy="152" r="4.5"/>
+      <circle class="key" cx="25" cy="178" r="4.5"/><circle class="key" cx="52" cy="178" r="4.5"/><circle class="key" cx="79" cy="178" r="4.5"/>
+    </g>
+  </g>
+
+  <g id="cube" transform="translate(76 282)">
+    <path class="outline" d="M0 32L66 0L132 32V108L66 142L0 108Z"/>
+    <path class="line" d="M0 32L66 65L132 32 M66 65V142"/>
+    <path id="letter-x" class="wire" d="M18 66L48 100 M48 80L18 86"/>
+    <path id="letter-y" class="wire" d="M84 80L98 94L114 66 M98 94V110"/>
+  </g>
+
+  <g id="soldering-iron" transform="translate(236 418) rotate(-8)">
+    <path class="outline" d="M0 0H84V18H0A9 9 0 0 1 0 0Z"/>
+    <rect class="outline" x="84" y="-6" width="16" height="30" rx="3"/>
+    <path class="accent" d="M100 3H158L184 9L158 15H100Z"/>
+  </g>
+</svg>

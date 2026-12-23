@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title id="title">Bench Night logo: a workbench</title>
+  <rect id="background" width="32" height="32" rx="4" fill="#0f4a40"/>
+  <path id="bench-top" d="M5 11H27" stroke="#f3d35c" stroke-width="4"/>
+  <path id="bench-legs" d="M8 11V24 M24 11V24" stroke="#f3d35c" stroke-width="4"/>
+</svg>

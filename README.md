@@ -1,5 +1,7 @@
 # Bench Night
 
+<img src="images/bench.svg" width="360" alt="A circuit board, a handheld radio, a calibration cube, and a soldering iron on a cutting mat">
+
 **Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish "someday."**
 
 Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month at Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana.
@@ -58,6 +60,7 @@ until I say yes.
 |---|---|
 | [`nights`](nights) | The plan for each night, and what happened |
 | [`projects`](projects) | Files and build notes to borrow from |
+| [`images`](images) | Drawings you or your AI can edit |
 | [`DECISIONS.md`](DECISIONS.md) | What's been decided, and why |
 
 Be kind, and work safely: [code of conduct](CODE_OF_CONDUCT.md).
