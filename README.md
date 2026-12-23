@@ -12,6 +12,8 @@ Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and
 
 **Everything is fair game.** The name, the date, the place, the plan, the tagline, the logo, and even the colors and fonts on the web page. It doesn't even have to stay in Fishers. It could move around, or run in more than one town. What's here is a first guess, so there's something to argue with.
 
+**Collaboration is the new competitive edge.** Take this idea, run it your way, and tell us what worked.
+
 **[Suggest a name](../../issues/new?template=idea.yml&title=Name:%20)** · **[Pick a date](../../issues/new?template=idea.yml&title=Date:%20)** · **[Redesign the page](../../issues/new?template=idea.yml&title=Look:%20)** · **[Share an idea](../../issues/new?template=idea.yml&title=Idea:%20)** · [See everything that's open](DECISIONS.md)
 
 ## Contribute
