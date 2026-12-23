@@ -14,5 +14,5 @@ body:
   - type: input
     id: needs
     attributes:
-      label: Which month, and what do you need from us? (optional)
-      placeholder: January. A power outlet and a big table
+      label: What do you need from us? (optional)
+      placeholder: A power outlet and a big table

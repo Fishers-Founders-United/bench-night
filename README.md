@@ -8,9 +8,9 @@
 
 Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month at Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana.
 
-**Next night:** Wednesday, January 27, 2027, 6:30 to 8:30 PM (proposed). [See the plan](nights/2027-01.md).
+**First night: date to be agreed.** The placeholder is Wednesday, January 27, 2027, 6:30 to 8:30 PM. [Tell us what works for you](../../issues/new?template=idea.yml&title=Date:%20), or [see the plan](nights/first-night.md).
 
-You don't need GitHub to come. Just show up.
+You don't need GitHub to come. Once the date is agreed, just show up.
 
 ## Contribute
 
@@ -27,7 +27,7 @@ So someone else can build it.
 
 ## Help make it a monthly thing
 
-We're trying three nights: January 27, February 24, and March 24, 2027 (proposed). If people keep coming back, it keeps going. Take one small job:
+The idea is to try three nights, one a month. If people keep coming back, it keeps going. Take one small job:
 
 | Job | What it takes |
 |---|---|

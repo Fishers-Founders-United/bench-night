@@ -1,6 +1,8 @@
-# January 27, 2027 (proposed)
+# The first night
 
-6:30 to 8:30 PM, Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
+**Date to be agreed.** The placeholder is Wednesday, January 27, 2027, 6:30 to 8:30 PM. [Tell us what works for you](../../../issues/new?template=idea.yml&title=Date:%20).
+
+Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
 
 | Time | What happens |
 |---|---|
@@ -17,6 +19,7 @@
 
 ## Still needed
 
+- [ ] An agreed date
 - [ ] Two co-hosts
 - [ ] RSVP page
 - [ ] A hands-on activity
