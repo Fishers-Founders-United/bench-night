@@ -14,9 +14,9 @@
 
 ## Demos
 
-1. Open. [Show something](../../../issues/new?template=pitch-a-demo.yml)
-2. Open
-3. Open
+1. **The Swapatron concept:** a free swap box for electronics parts. Shown by Shane, who'd love help building it. [More about it](../projects/swapatron)
+2. Open. [This could be you](../../../issues/new?template=pitch-a-demo.yml)
+3. Open. [Or you](../../../issues/new?template=pitch-a-demo.yml)
 
 ## Still needed
 
