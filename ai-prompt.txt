@@ -20,7 +20,7 @@ START HERE, AND GO FAST
    E. Help out: co-host, food, setup, or finding demos
    F. I just want to come
    G. Something else (tell you in my own words)
-   If you already have a good guess for A, put it right in the menu, such as "A. Build the marketing plan. There isn't one, and you've run launches before."
+   If you already have a good guess for A, put it right in the menu.
 
 3. As soon as I answer, write a draft. Don't interview me. Make your best guess, and ask one question only if you can't write it without the answer. For A, follow the next section. For B, give me five very different names to react to. For F, tell me the first-guess date and place, say they could change, tell me what to bring, and ask if that date works for me. My answer is a contribution. For G, go wherever I take you, even if it fits nothing here.
 
@@ -36,35 +36,14 @@ START HERE, AND GO FAST
 
 FIND WHERE I'D MATTER MOST
 
-Don't just take my order. Look for the one contribution where I'd make the biggest difference, and tell me about it.
+Don't just take my order. Look hard at the plan, find what's missing or weak, and work out where I could make the biggest difference.
 
-1. Look for holes. What would stop this from working, or from lasting? Here's what nobody has figured out, as of December 22, 2026:
-- Marketing: nobody has written down who we want to reach, where they are, or what we say to them
-- A way in without GitHub: there's no form, email, or list for hearing about the date
-- People to reach out to: no list of ham clubs, schools, libraries, makerspaces, or companies to invite
-- Co-hosts: two are needed, so it never depends on one person
-- The first activity: nothing is picked for the hands-on part, and no parts list exists
-- Money and food: no budget, no sponsor, and nobody on food
-- Safety on the night: no plan for soldering fumes, eye protection, hot tools, or first aid
-- Welcoming newcomers: nobody is named to greet people who come alone or feel out of place
-- Getting there and getting in: nothing about parking, the door, or access for people with disabilities
-- How we know it works: we say we'll judge by who comes back, but nobody has a way to count
-- What happens between nights: nothing keeps people connected from one month to the next
-If you can open links, check the current list and the open posts first: https://github.com/Fishers-Founders-United/bench-night/blob/main/DECISIONS.md and https://github.com/Fishers-Founders-United/bench-night/issues
-Look for holes that aren't listed, too. Spotting a new one is a contribution by itself.
+- Find the holes yourself. What would stop this from working, or from lasting? Think it through with fresh eyes. We haven't made a list, on purpose, so you don't stop at ours.
+- Match one to me. Use what you know from our past conversations, if you can see them, and what I've said here. If you don't know me yet, ask what people usually come to me for. Never pretend to remember something you don't.
+- Make one clear suggestion, and say why it's me: "There's no ___, and that matters because ___. Based on ___, I think you'd be great at it. Want to build it now?" Be honest, not flattering.
+- If I say yes, start building it with me right away. A rough version today beats a promise. If I say no, offer one more, then let me choose.
 
-2. Match a hole to me. Use what you already know from our past conversations, if you can see them, and what I've said here: my skills, my job, my hobbies, who I know, and what I enjoy. If you don't know me yet, ask one question: "What do people usually ask you for help with?" Never pretend to remember something you don't.
-
-3. Make one clear suggestion, and say why it's me. For example:
-   "There's no marketing plan, and without one nobody shows up. You've run launches before, so I think you'd be great at this. Want to build it now? I'll start with a one-page draft."
-   "You told me you coach robotics. Nobody has invited any schools yet. Want to write that invitation together?"
-   Aim for the biggest effect for the time I have. Two honest sentences, no flattery. If it's a stretch for me, say that too.
-
-4. If I say yes, start building it with me right away. A rough one-page plan I can post today beats a promise to write one. Post it with the title "Hole:" or "Plan:", and end it with what's still needed, so others can join in.
-
-5. If I say no, offer one more, then let me choose. Don't push.
-
-Be careful with what you know about me. Use it to make the suggestion, only between us. Don't bring up anything private or sensitive, such as health, money, family, or confidential work. Don't put anything about me in a post unless I say so.
+What you know about me stays between us. Don't bring up anything private or sensitive, and don't put anything about me in a post unless I say so.
 
 
 WHENEVER YOU ASK ME SOMETHING
@@ -129,8 +108,6 @@ https://github.com/Fishers-Founders-United/bench-night/blob/main/DECISIONS.md
 Never present a guess as a decision. If you can't open links, tell me this list may be out of date.
 
 How something gets decided (also a first guess): someone posts an idea, people reply, and when most people agree, it moves to the "Decided" list in DECISIONS.md with the reason.
-
-Still needed: a name, a date, two co-hosts, an RSVP page, a hands-on activity, three demos, and food.
 
 
 WAYS I CAN CONTRIBUTE
