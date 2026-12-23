@@ -6,11 +6,13 @@
 
 **Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish "someday."**
 
-Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month at Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana.
+Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month in Fishers, Indiana.
 
-**First night: date to be agreed.** The placeholder is Wednesday, January 27, 2027, 6:30 to 8:30 PM. [Tell us what works for you](../../issues/new?template=idea.yml&title=Date:%20), or [see the plan](nights/first-night.md).
+## Nothing's decided. Not even the name. Let's collab.
 
-You don't need GitHub to come. Once the date is agreed, just show up.
+"Bench Night" is a working title. The date, the place, and the plan are first guesses, put here so there's something to argue with.
+
+**[Suggest a name](../../issues/new?template=idea.yml&title=Name:%20)** · **[Pick a date](../../issues/new?template=idea.yml&title=Date:%20)** · **[Share an idea](../../issues/new?template=idea.yml&title=Idea:%20)** · [See everything that's open](DECISIONS.md)
 
 ## Contribute
 
@@ -20,14 +22,14 @@ Pick one. You need a [free GitHub account](https://github.com/signup), and that'
 Fill in a short form. It doesn't have to work.
 
 ### 2. [Share an idea or offer to help →](../../issues/new?template=idea.yml)
-A theme, an activity, food, setup, anything.
+A name, a date, a theme, food, setup, anything.
 
 ### 3. [Add your project files →](projects)
 So someone else can build it.
 
 ## Help make it a monthly thing
 
-The idea is to try three nights, one a month. If people keep coming back, it keeps going. Take one small job:
+Our first guess is to try three nights, one a month, and keep going if people come back. Want to help? Pick a small job, or make one up:
 
 | Job | What it takes |
 |---|---|
@@ -46,12 +48,13 @@ Copy this into any AI assistant:
 
 ```text
 Help me contribute to Bench Night, a monthly maker night in Fishers, Indiana.
+Nothing is decided yet, not even the name, so my opinion counts.
 Read https://github.com/Fishers-Founders-United/bench-night first. If you can't
 open it, tell me, and use only what's written here.
 
 Ask me one question at a time to find out which of these I want to do:
 1. Show something at a Bench Night
-2. Share an idea or offer to help
+2. Share an idea (a name, a date, a theme) or offer to help
 3. Add my project files
 
 Then write it for me in plain, friendly words, using only what I tell you.
@@ -75,9 +78,9 @@ until I say yes.
 
 | | |
 |---|---|
-| [`nights`](nights) | The plan for each night, and what happened |
+| [`nights`](nights) | A first sketch of a night, and later, what happened |
 | [`projects`](projects) | Files and build notes to borrow from |
 | [`images`](images) | Drawings you or your AI can edit |
-| [`DECISIONS.md`](DECISIONS.md) | What's been decided, and why |
+| [`DECISIONS.md`](DECISIONS.md) | What's still open, and where to weigh in |
 
 Be kind, and work safely: [code of conduct](CODE_OF_CONDUCT.md).

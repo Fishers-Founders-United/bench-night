@@ -1,12 +1,24 @@
 # Decisions
 
-Talk anywhere. It isn't decided until it's here.
+**Nothing is decided yet.** Everything below is open. The guesses are only there to react to.
 
-| Decision | Why | Status |
+| Question | Our first guess | Weigh in |
 |---|---|---|
-| Run three nights, one a month, then decide whether to continue | Monthly events are easy to start and hard to keep going. We'll judge by who comes back | Proposed |
-| First night on Wednesday, January 27, 2027, 6:30 to 8:30 PM | A placeholder, so there's something to react to | Placeholder, not agreed |
-| Luma for RSVPs, GitHub for everything else | Nobody should need GitHub to come, and guest details don't belong in a public repo | Proposed |
-| No chat server for now | An empty one makes a new event look dead. We'll add one when regulars ask | Proposed |
+| What's it called? | Bench Night (working title) | [Suggest a name](../../issues/new?template=idea.yml&title=Name:%20) |
+| When is the first one? | Wednesday, January 27, 2027, 6:30 to 8:30 PM | [Pick a date](../../issues/new?template=idea.yml&title=Date:%20) |
+| Where? | Indiana IoT Lab, 9059 Technology Lane, Fishers | [Suggest a place](../../issues/new?template=idea.yml&title=Place:%20) |
+| How often? | Monthly. Try three, then see | [Say what you think](../../issues/new?template=idea.yml&title=How%20often:%20) |
+| What happens on the night? | [This sketch](nights/first-night.md) | [Change it](../../issues/new?template=idea.yml&title=Plan:%20) |
+| Where do we talk and sign up? | Luma for RSVPs, GitHub for the rest, and no chat server yet | [Suggest something else](../../issues/new?template=idea.yml&title=Tools:%20) |
 
-Want to change something? [Share an idea](../../issues/new?template=idea.yml).
+## How something gets decided
+
+1. Someone posts an idea, and people reply to it.
+2. When most people agree, it moves to the list below, with the reason.
+3. If we learn something new, we change it.
+
+(That's a first guess too.)
+
+## Decided
+
+Nothing yet.

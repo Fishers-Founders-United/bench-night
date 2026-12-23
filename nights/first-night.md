@@ -1,8 +1,9 @@
 # The first night
 
-**Date to be agreed.** The placeholder is Wednesday, January 27, 2027, 6:30 to 8:30 PM. [Tell us what works for you](../../../issues/new?template=idea.yml&title=Date:%20).
+**A first sketch. None of this is decided.** [Change it](../../../issues/new?template=idea.yml&title=Plan:%20).
 
-Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
+- **When:** maybe Wednesday, January 27, 2027, 6:30 to 8:30 PM
+- **Where:** maybe Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
 
 | Time | What happens |
 |---|---|
@@ -19,7 +20,8 @@ Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
 
 ## Still needed
 
-- [ ] An agreed date
+- [ ] A name
+- [ ] A date
 - [ ] Two co-hosts
 - [ ] RSVP page
 - [ ] A hands-on activity
