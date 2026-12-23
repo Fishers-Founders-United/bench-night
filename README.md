@@ -25,6 +25,21 @@ A theme, an activity, food, setup, anything.
 ### 3. [Add your project files →](projects)
 So someone else can build it.
 
+## Help make it a monthly thing
+
+We're trying three nights: January 27, February 24, and March 24, 2027 (proposed). If people keep coming back, it keeps going. Take one small job:
+
+| Job | What it takes |
+|---|---|
+| [Co-host](../../issues/new?template=idea.yml&title=Helping:%20Co-host) | Be there for all three nights, and help steer |
+| [Find demos](../../issues/new?template=idea.yml&title=Helping:%20Find%20demos) | Talk three people into showing something |
+| [Lead an activity](../../issues/new?template=idea.yml&title=Helping:%20Lead%20an%20activity) | Pick one thing everyone can try in 45 minutes |
+| [Bring food](../../issues/new?template=idea.yml&title=Helping:%20Bring%20food) | Feed one night, or find a sponsor |
+| [Set up or clean up](../../issues/new?template=idea.yml&title=Helping:%20Set%20up%20or%20clean%20up) | 30 minutes, before or after |
+| [Write the recap](../../issues/new?template=idea.yml&title=Helping:%20Write%20the%20recap) | Photos and a few lines, so people see what they missed |
+
+No time for a job? Come, and bring one person who has a half-finished project.
+
 ## Or let your AI help
 
 Copy this into any AI assistant:
