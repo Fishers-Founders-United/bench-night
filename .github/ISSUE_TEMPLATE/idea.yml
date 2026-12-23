@@ -1,5 +1,5 @@
 name: Share an idea or offer to help
-description: Nothing is decided yet. A name, a date, a theme, food, co-hosting, anything.
+description: Nothing is decided yet. A name, a date, a theme, a project, food, co-hosting, anything.
 title: "Idea: "
 labels: ["idea"]
 body:
@@ -7,6 +7,6 @@ body:
     id: idea
     attributes:
       label: What's on your mind?
-      description: This post is public, so please leave out phone numbers, addresses, and emails.
+      description: You can drag in a picture or a ZIP. This post is public, so please leave out phone numbers, addresses, and emails.
     validations:
       required: true

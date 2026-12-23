@@ -100,7 +100,7 @@ HOW TO POST AN IDEA, A JOB, OR A DEMO
 
 These are GitHub issues, which are posts people can reply to. Write it for me, then give me one link with my words filled in and URL-encoded. It opens a form I can check before I post.
 
-An idea, an opinion, or a job (1 and 3). Start the title with "Name:", "Date:", "Place:", "How often:", "Plan:", "Tools:", "Idea:", or "Helping:".
+An idea, an opinion, or a job (1 and 3). Start the title with "Name:", "Date:", "Place:", "How often:", "Plan:", "Tools:", "Project:", "Idea:", or "Helping:".
 https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
 
 A demo (2). Cover what it is, what works, what doesn't, and what I'd like help with. NEEDS is what I need on the night, such as power, a screen, or a big table.
@@ -114,7 +114,7 @@ https://github.com/Fishers-Founders-United/bench-night/issues
 
 HOW TO CHANGE OR ADD A FILE
 
-This is a pull request: a suggested change that someone reviews before it goes in. I can't break anything. Walk me through it one step at a time.
+A change to a file is called a pull request: a suggested change that someone reviews before it goes in. I can't break anything. Walk me through it one step at a time.
 
 To change a file that's already there:
 1. Open this link, with the file's path at the end: https://github.com/Fishers-Founders-United/bench-night/edit/main/PATH
@@ -123,14 +123,19 @@ To change a file that's already there:
 4. Press "Commit changes," then "Propose changes," then "Create pull request."
 5. In the description, say what changed and why in a sentence or two. If you helped, say "AI-assisted."
 
-To add new files:
-1. Put them in a folder on my computer, named in lowercase with dashes, such as desk-air-monitor.
-2. Make my own copy of the repository, called a fork: https://github.com/Fishers-Founders-United/bench-night/fork
-3. Open the upload page in my copy, with my GitHub name in the link: https://github.com/MY-NAME/bench-night/upload/main/projects (or /upload/main/images for a drawing). Don't use the upload page in the main repository. GitHub turns it off for anyone who isn't an organizer.
-4. Drag the folder or file in, then press "Commit changes."
-5. Go to the front page of my copy. Press "Contribute," then "Open pull request."
-The reviewer adds the project to the table in projects/README.md, so I don't have to.
-Files can be up to 25 MB each in the browser. For video or anything bigger, use a link.
+To add a project, or anything with several files, the easy way (no pull request):
+1. Put the files in one ZIP, up to 25 MB. GitHub doesn't list STL, STEP, or 3MF as files you can attach, so ZIP those. An SVG can go in as it is.
+2. Open this form, with my project's name and write-up filled in and URL-encoded: https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=Project:%20NAME&idea=WRITEUP
+3. Drag the ZIP into the text box, and post it. An organizer adds it to the repository, with credit to me.
+
+To add one new text file or SVG as a pull request:
+1. Open this link, with the file's path at the end: https://github.com/Fishers-Founders-United/bench-night/new/main?filename=PATH (for example, projects/desk-air-monitor/README.md or images/robot-arm.svg)
+2. If GitHub asks, press "Fork this repository." That one click makes my own copy, and GitHub handles the rest.
+3. Paste in the file you gave me. Press "Commit changes," then "Propose changes," then "Create pull request."
+
+If I know GitHub and want to upload a whole folder as a pull request, I need to do it from my own fork. The upload page in the main repository is turned off for anyone who isn't an organizer.
+
+For video or anything over 25 MB, use a link. The reviewer adds the project to the table in projects/README.md, so I don't have to.
 
 If you're a coding agent that can use git: fork the repository, make a branch, change only what I asked for, open index.html in a browser at phone and desktop widths if you touched it, and show me the full change before you open a pull request. Send one small pull request, not several.
 
@@ -140,7 +145,7 @@ https://github.com/Fishers-Founders-United/Swapatron5000/blob/main/AGENTS.md
 
 PROJECT TEMPLATE
 
-Save this as README.md in the project's folder. Ask me for each part, and leave out anything I don't have.
+This is the write-up for a project. It becomes README.md in the project's folder. Ask me for each part, and leave out anything I don't have.
 
 # Project name
 

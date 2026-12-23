@@ -7,15 +7,9 @@
 
 ## Add yours
 
-1. Copy the template below into a file named `README.md` on your computer, and fill it in.
-2. Put it in a folder named after your project, along with your files.
-3. [Make your own copy of this repository](../../../fork), called a fork.
-4. In your copy, open the `projects` folder. Press **Add file**, then **Upload files**, and drag your folder in. Press **Commit changes**.
-5. Go to the front page of your copy. Press **Contribute**, then **Open pull request**. Someone will check it and add it to the table above.
+**The easy way: [fill in this form](../../../issues/new?template=idea.yml&title=Project:%20&idea=What%20it%20does%2C%20in%20one%20sentence.%0A%0A-%20Made%20by%3A%0A-%20Shown%20at%3A%0A-%20License%3A%0A%0A%23%23%20Parts%0A%0A-%0A%0A%23%23%20How%20to%20build%20it%0A%0A1.%0A%0A%23%23%20What%20went%20wrong).** Say what it is, and drag in a ZIP of your files if you have any (up to 25 MB). Someone will add it here, with credit to you. Already on GitHub or Printables? Just paste the link.
 
-Already on GitHub somewhere else? Skip the files, and just link to it, like [Swapatron](swapatron) does.
-
-Files can be up to 25 MB each. For video or anything bigger, put a link in your README.
+**Prefer a pull request?** [Start your project's page here](../../../new/main?filename=projects/my-project/README.md&value=%23%20Project%20name%0A%0AWhat%20it%20does%2C%20in%20one%20sentence.%0A%0A-%20Made%20by%3A%0A-%20Shown%20at%3A%0A-%20License%3A%0A%0A%23%23%20Parts%0A%0A-%0A%0A%23%23%20How%20to%20build%20it%0A%0A1.%0A%0A%23%23%20What%20went%20wrong%0A), and change `my-project` in the name at the top. If GitHub asks, press **Fork this repository**. That one click makes your own copy, and GitHub handles the rest. Then press **Commit changes**, **Propose changes**, and **Create pull request**.
 
 Only add files you have the right to share. If you don't name a license, the [MIT License](../LICENSE) applies.
 
