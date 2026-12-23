@@ -169,6 +169,22 @@ footer p{margin:0 0 .35rem}
  <p><a href="https://github.com/Fishers-Founders-United/bench-night">Everything here is on GitHub</a>, and you can change it. <a href="https://github.com/Fishers-Founders-United/bench-night/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a></p>
 </div></footer>
 <script>
+// Backup for section links: if the browser opens at the top, go to the section in the address.
+(() => {
+  let done = false;
+  const stop = () => { done = true; };
+  const jump = () => {
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (done || !target || document.hidden) return;
+    if (scrollY < 2) target.scrollIntoView();
+    if (scrollY >= 2) done = true;
+  };
+  for (const e of ['wheel', 'touchstart', 'keydown', 'mousedown']) addEventListener(e, stop, { once: true, passive: true });
+  addEventListener('load', () => { jump(); setTimeout(jump, 300); });
+  addEventListener('pageshow', jump);
+  document.addEventListener('visibilitychange', jump);
+})();
+
 // Loads ai-prompt.txt, so editing that one file updates this page.
 (async () => {
   const box = document.getElementById('prompt-text'), button = document.getElementById('copy');
