@@ -6,7 +6,7 @@
 |---|---|---|
 | What's it called? | Bench Night (working title) | [Suggest a name](../../issues/new?template=idea.yml&title=Name:%20) |
 | When is the first one? | Wednesday, January 27, 2027, 6:30 to 8:30 PM | [Pick a date](../../issues/new?template=idea.yml&title=Date:%20) |
-| Where? | Indiana IoT Lab, 9059 Technology Lane, Fishers | [Suggest a place](../../issues/new?template=idea.yml&title=Place:%20) |
+| Where? | Start at Indiana IoT Lab, 9059 Technology Lane, Fishers. It could move around, or run in more than one town | [Suggest a place](../../issues/new?template=idea.yml&title=Place:%20) |
 | How often? | Monthly. Try three, then see | [Say what you think](../../issues/new?template=idea.yml&title=How%20often:%20) |
 | What happens on the night? | [This sketch](nights/first-night.md) | [Change it](../../issues/new?template=idea.yml&title=Plan:%20) |
 | How does it look? | Green cutting mat, yellow, and white, with the Barlow font | [Redesign it](../../issues/new?template=idea.yml&title=Look:%20) |

@@ -96,7 +96,7 @@ Everything is fair game, as it says at the top. What exists now is a first guess
 The first guesses, as of December 22, 2026:
 - Name: Bench Night
 - First night: Wednesday, January 27, 2027, 6:30 to 8:30 PM
-- Place: Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
+- Place: Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana, to start. It doesn't have to stay in Fishers. It could move around, or run in several places at once. If I'm somewhere else, starting one near me is a great contribution
 - How often: monthly. Try three nights, then see if people keep coming back
 - Sign-ups: Luma for RSVPs (not set up yet), GitHub for everything else, and no chat server for now
 - The look: a green cutting mat with yellow and white, and the Barlow font
