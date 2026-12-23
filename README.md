@@ -79,7 +79,7 @@ until I say yes.
 | | |
 |---|---|
 | [`nights`](nights) | A first sketch of a night, and later, what happened |
-| [`projects`](projects) | Files and build notes to borrow from |
+| [`projects`](projects) | Things people are building, starting with [Swapatron](projects/swapatron) |
 | [`images`](images) | Drawings you or your AI can edit |
 | [`DECISIONS.md`](DECISIONS.md) | What's still open, and where to weigh in |
 

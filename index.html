@@ -56,6 +56,7 @@ h2{font-size:clamp(2.25rem,5vw,3.25rem);margin-bottom:1.5rem}
 .two p{margin:0 0 1rem;max-width:36em}
 .doors{display:grid;gap:0;margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
 .doors a{display:block;padding:.85rem 0;border-bottom:1px solid var(--rule);font-weight:600}
+.doors li:has(p){padding:.85rem 0;border-bottom:1px solid var(--rule)}.doors li:has(p) a{padding:0;border:0;display:inline-block}.doors p{margin:.15rem 0 0;max-width:42em}
 .doors a:hover{color:var(--mat);text-decoration-thickness:2px}
 footer{background:var(--mat-deep);color:var(--soft);padding-block:2rem}
 footer p{margin:0 0 .35rem}
@@ -102,6 +103,14 @@ footer p{margin:0 0 .35rem}
   </ol>
  </section>
 
+ <section>
+  <h2>On the bench</h2>
+  <ul class="doors">
+   <li><a href="https://fishers-founders-united.github.io/Swapatron5000/">IoT Swapatron 5000</a><p>A free outdoor swap box that eats spare electronics parts and gives them to whoever needs them next. It isn't built yet, so come help design it.</p></li>
+   <li><a href="https://github.com/Fishers-Founders-United/bench-night/tree/main/projects">Add your project</a><p>Working, broken, or still an idea.</p></li>
+  </ul>
+ </section>
+
  <section class="two">
   <div class="first" id="first">
    <h2>First time?</h2>
@@ -115,7 +124,6 @@ footer p{margin:0 0 .35rem}
     <li><a href="https://github.com/Fishers-Founders-United/bench-night#help-make-it-a-monthly-thing">Help make it a monthly thing</a></li>
     <li><a href="https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch-a-demo.yml">Offer something to show</a></li>
     <li><a href="https://github.com/Fishers-Founders-United/bench-night/blob/main/DECISIONS.md">See what's still open (all of it)</a></li>
-    <li><a href="https://github.com/Fishers-Founders-United/bench-night/tree/main/projects">Add or borrow project files</a></li>
     <li><a href="https://github.com/Fishers-Founders-United/bench-night#or-let-your-ai-help">Let your AI help you contribute</a></li>
    </ul>
   </div>
