@@ -1,5 +1,5 @@
 name: Pitch a demo
-description: Show something for five minutes. It doesn't have to be finished.
+description: Show your next big thing, or the whizbang you'll finish someday. Five minutes, and it doesn't have to work.
 title: "Demo: "
 labels: ["demo"]
 body:
@@ -18,7 +18,8 @@ body:
     attributes:
       label: What's the closest fit?
       options:
-        - Electronics or IoT
+        - Dev boards or Internet of Things
+        - Electronics
         - 3D printing or fabrication
         - AI or software
         - Radio

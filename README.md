@@ -1,8 +1,8 @@
 # Bench Night
 
-**Bring what you're building.** A monthly night in Fishers, Indiana for people who make things: electronics, 3D printing, AI, amateur radio, and any science you can fit on a table.
+**Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish "someday."**
 
-Finished, half finished, or on fire last week. All of it counts.
+Bench Night is a monthly night in Fishers, Indiana for people who make things: dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and any science you can fit on a table.
 
 > **Status: getting started.** The first night is proposed for Wednesday, January 27, 2027, 6:30 to 8:30 PM, at Indiana IoT Lab, 9059 Technology Lane, Fishers. RSVP opens once the date is confirmed.
 
