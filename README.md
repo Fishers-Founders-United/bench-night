@@ -41,7 +41,7 @@ If yours can't open links, [copy the whole prompt from our web page](https://fis
 
 - **When:** Wednesday, January 27, 2027, 6:30 to 8:30 PM, then monthly
 - **Where:** Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
-- **What:** projects on tables, three short demos, and something hands-on for everyone. [Here's a sketch](nights/first-night.md)
+- **What:** projects on tables, two-minute demos, and something hands-on for everyone. [Here's a sketch](nights/first-night.md)
 
 Don't like it? Good, [change it](DECISIONS.md).
 

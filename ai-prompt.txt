@@ -117,7 +117,7 @@ The first guesses, as of December 22, 2026:
 - How often: monthly. Try three nights, then see if people keep coming back
 - Sign-ups: Luma for RSVPs (not set up yet), GitHub for everything else, and no chat server for now
 - The look: a green cutting mat with yellow and white, and the Barlow font
-- The night: 6:30 doors open and projects go on tables. 7:00 three demos, five minutes each. 7:20 a hands-on activity everyone can try. 8:10 pick next month's theme
+- The night: 6:30 doors open and projects go on tables. 7:00 quick demos, two minutes each, about six of them. Show 5 images at 20 seconds each, or just talk and show the thing. The last 20 seconds are always "Here's what I need help with." 7:20 a hands-on activity everyone can try. 8:10 pick next month's theme
 
 These change. If you can open links, check the current list first, and trust it over this one:
 https://github.com/Fishers-Founders-United/bench-night/blob/main/DECISIONS.md
@@ -133,7 +133,7 @@ WAYS I CAN CONTRIBUTE
    Suggest a name, a date, a place, a theme, a tagline, or a better plan.
 
 2. Show something
-   Offer a five-minute demo. It can be broken, half finished, or just an idea.
+   Offer a two-minute demo. It can be broken, half finished, or just an idea. If I want, help me plan it: 5 images at 20 seconds each, or a two-minute talk, always ending with "Here's what I need help with." Write that last line with me, and make it specific.
 
 3. Take a small job
    - Co-host: be there for all three nights, and help steer
@@ -194,10 +194,10 @@ These are GitHub issues, which are posts people can reply to.
 
 Hellos, offers to help, names, dates, places, and the look have shared threads, listed near the top. Use those first, so ideas land together.
 
-Any other idea or opinion. Start the title with "How often:", "Plan:", "Hole:", "Tools:", "Project:", or "Idea:".
+Any other idea or opinion. Start the title with "How often:", "Plan:", "Hole:", "Tools:", "Demos:", "Project:", or "Idea:".
 https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
 
-A demo (2). Cover what it is, what works, what doesn't, and what I'd like help with. NEEDS is what I need on the night, such as power, a screen, or a big table.
+A demo (2). Cover what it is, what works, and what doesn't, and end with "Here's what I need help with: ___." NEEDS is what I need on the night, such as power, a screen, or a big table.
 https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch-a-demo.yml&title=Demo:%20TITLE&what=DESCRIPTION&needs=NEEDS
 
 If the link would be very long, give me the short link and the text to paste instead.

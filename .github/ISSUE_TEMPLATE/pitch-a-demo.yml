@@ -1,5 +1,5 @@
 name: Show something
-description: Your next big thing, or the whizbang you'll finish someday. Five minutes, and it doesn't have to work.
+description: Your next big thing, or the whizbang you'll finish someday. Two minutes, and it doesn't have to work.
 title: "Demo: "
 labels: ["demo"]
 body:
@@ -8,7 +8,10 @@ body:
     attributes:
       label: What would you like to show?
       description: This post is public, so please leave out phone numbers, addresses, and emails.
-      placeholder: A soil sensor that texts me when the tomatoes are thirsty. Someday.
+      placeholder: |
+        A soil sensor that texts me when the tomatoes are thirsty. Someday.
+
+        Here's what I need help with: it only works indoors.
     validations:
       required: true
   - type: input
