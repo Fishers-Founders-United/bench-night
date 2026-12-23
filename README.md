@@ -4,72 +4,68 @@
 
 ### I'll finish it ~~someday~~ Wednesday.
 
-**Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish "someday."**
+**Welcome! You're early, which is the best time to be here.**
 
-Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month in Fishers, Indiana.
+We're starting a monthly night for people who make things: dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish "someday."
 
-## Nothing's decided. Not even the name. Let's collab.
+**Nothing is decided. Not even the name.** Everything is fair game, and we'd love your help.
 
-**Everything is fair game.** The name, the date, the place, the plan, the tagline, the logo, and even the colors and fonts on the web page. It doesn't even have to stay in Fishers. It could move around, or run in more than one town. What's here is a first guess, so there's something to argue with.
+## Jump in
 
-**Collaboration is the new competitive edge.** Take this idea, run it your way, and tell us what worked.
+Pick any one. Most take about a minute.
 
-**[Suggest a name](../../issues/1)** · **[Pick a date](../../issues/2)** · **[Redesign the page](../../issues/4)** · **[Share an idea](../../issues/new?template=idea.yml&title=Idea:%20)** · [See everything that's open](DECISIONS.md)
+- 👋 **[Say hi](../../issues/5)** and tell us what you make
+- 💡 **[Suggest a name](../../issues/1)**
+- 📅 **[Pick a date](../../issues/2)**
+- 📍 **[Suggest a place](../../issues/3)**, or start one in your town
+- 🎨 **[Change the look](../../issues/4)**, right down to the colors and fonts
+- 🔧 **[Show something](../../issues/new?template=pitch-a-demo.yml)** you're building. It doesn't have to work
+- ✨ **[Something else](../../issues/new?template=idea.yml)**
 
-## Contribute
+See an idea you like? Give it a 👍. That's a vote, and it counts.
 
-Pick one. You need a [free GitHub account](https://github.com/signup), and that's all. (GitHub is for ages 13 and up. Younger makers can have a parent or guardian post for them.)
+*Posting takes a [free GitHub account](https://github.com/signup), for ages 13 and up. Younger makers can have a parent or guardian post for them.*
 
-### 1. [Show something →](../../issues/new?template=pitch-a-demo.yml)
-Fill in a short form. It doesn't have to work.
+## Let your AI help
 
-### 2. [Share an idea or offer to help →](../../issues/new?template=idea.yml)
-A name, a date, a theme, food, setup, anything.
-
-### 3. [Add your project files →](projects)
-So someone else can build it.
-
-## Help make it a monthly thing
-
-Our first guess is to try three nights, one a month, and keep going if people come back. Want to help? Pick a small job, or make one up:
-
-| Job | What it takes |
-|---|---|
-| [Co-host](../../issues/new?template=idea.yml&title=Helping:%20Co-host) | Be there for all three nights, and help steer |
-| [Find demos](../../issues/new?template=idea.yml&title=Helping:%20Find%20demos) | Talk three people into showing something |
-| [Lead an activity](../../issues/new?template=idea.yml&title=Helping:%20Lead%20an%20activity) | Pick one thing everyone can try in 45 minutes |
-| [Bring food](../../issues/new?template=idea.yml&title=Helping:%20Bring%20food) | Feed one night, or find a sponsor |
-| [Set up or clean up](../../issues/new?template=idea.yml&title=Helping:%20Set%20up%20or%20clean%20up) | 30 minutes, before or after |
-| [Write the recap](../../issues/new?template=idea.yml&title=Helping:%20Write%20the%20recap) | Photos and a few lines, so people see what they missed |
-
-No time for a job? Come, and bring one person who has a half-finished project.
-
-## Vote, or just follow along
-
-- **Vote:** give a 👍 to any idea you like. [See what people like most](../../issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc).
-- **Hear only the big news:** press **Watch**, then **Custom**, then **Releases**. We'll post a release when a date is set, and GitHub will let you know.
-
-## Or let your AI help
-
-Paste this into any AI assistant that can open links:
+Paste this into any AI assistant that can open links. It will find a good fit for you and help you write it up.
 
 ```text
 Read https://raw.githubusercontent.com/Fishers-Founders-United/bench-night/main/ai-prompt.txt
 and follow it to help me contribute to Bench Night.
 ```
 
-If your AI can't open links, copy [the whole prompt](ai-prompt.txt) instead. It gets you to a first contribution in a few minutes, and it knows that everything is fair game.
+If yours can't open links, [copy the whole prompt from our web page](https://fishers-founders-united.github.io/bench-night/#ai). You always see the final version before anything is posted.
 
-**Make it better:** the prompt is a file like any other, and the web page shows whatever is in it. [Suggest an improvement](../../edit/main/ai-prompt.txt).
+## Our first guess
+
+- **When:** Wednesday, January 27, 2027, 6:30 to 8:30 PM, then monthly
+- **Where:** Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
+- **What:** projects on tables, three short demos, and something hands-on for everyone. [Here's a sketch](nights/first-night.md)
+
+Don't like it? Good, [change it](DECISIONS.md).
+
+## Help make it a monthly thing
+
+We need co-hosts, people to find demos, someone to lead an activity, food, setup and cleanup, and someone to write recaps. Take one, share one, or make one up. **[Tell us in the hello thread](../../issues/5).**
+
+## Just want to come, or follow along?
+
+You're welcome either way. You don't need a project, experience, or a GitHub account to come. Kids are welcome with a parent or guardian who stays with them.
+
+To hear when a date is set, press **Watch** at the top of this page, then **Custom**, then **Releases**.
+
+## Take it and run
+
+**Collaboration is the new competitive edge.** Start one in your town, use anything here, and tell us what worked and what flopped.
 
 ## Find your way around
 
 | | |
 |---|---|
-| [`nights`](nights) | A first sketch of a night, and later, what happened |
-| [`projects`](projects) | Things people are building, starting with [Swapatron](projects/swapatron) |
-| [`images`](images) | Drawings you or your AI can edit |
-| [`ai-prompt.txt`](ai-prompt.txt) | The prompt that helps any AI help you |
-| [`DECISIONS.md`](DECISIONS.md) | What's still open, and where to weigh in |
-
-Be kind, and work safely: [code of conduct](CODE_OF_CONDUCT.md).
+| [Projects](projects) | What people are building, starting with [Swapatron](projects/swapatron). Add yours |
+| [Decisions](DECISIONS.md) | What's still open. Right now, all of it |
+| [Nights](nights) | The plan for each night, and later, what happened |
+| [Images](images) | Drawings you or your AI can edit |
+| [AI prompt](ai-prompt.txt) | Make it better for the next person |
+| [Code of conduct](CODE_OF_CONDUCT.md) | Be kind, and work safely |

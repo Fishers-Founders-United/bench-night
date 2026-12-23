@@ -5,6 +5,7 @@ Every image here is an SVG: plain text that any AI, or any text editor, can chan
 | File | Used for |
 |---|---|
 | [`bench.svg`](bench.svg) | The drawing on the web page and the README |
+| [`social-card.svg`](social-card.svg) | The picture people see when they share the page. `social-card.png` is a copy of it, because most apps can't show an SVG |
 | [`scribble.svg`](scribble.svg) | The scribble through "someday" in the tagline |
 | [`logo.svg`](logo.svg) | The icon in the browser tab |
 

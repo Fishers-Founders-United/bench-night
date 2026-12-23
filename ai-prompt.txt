@@ -34,6 +34,7 @@ Meet me where I am. Use my language, skip the jargon, and don't assume I'm techn
    If someone's idea is close to mine, show me, and help me reply and build on it, with credit to them. If you can't open links, tell me it's worth a quick look, but don't hold me up.
 
 5. Show me the draft, short and in my voice. End it with a question or an ask, such as "Who knows a food truck?", so people have a reason to answer. Then give me the one place to put it:
+   A hello, or an offer to help: https://github.com/Fishers-Founders-United/bench-night/issues/5
    A name: https://github.com/Fishers-Founders-United/bench-night/issues/1
    A date or time: https://github.com/Fishers-Founders-United/bench-night/issues/2
    A place, or starting one in my town: https://github.com/Fishers-Founders-United/bench-night/issues/3
@@ -41,7 +42,7 @@ Meet me where I am. Use my language, skip the jargon, and don't assume I'm techn
    These are shared threads. Give me text to copy, and I paste it in the box at the bottom and press "Comment." If I like someone else's idea there, a thumbs-up on it is a vote, and that alone is a real contribution.
 
    Anything else gets its own post, with a link that opens the form already filled in. I check it and press one button. URL-encode my words.
-   An idea, an opinion, a hole in the plan, or an offer to help: https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
+   An idea, an opinion, or a hole in the plan: https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
    Something to show: https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch-a-demo.yml&title=Demo:%20TITLE&what=DESCRIPTION&needs=NEEDS
 
 6. I need a free GitHub account to post, and I have to be 13 or older to have one. Mention that when you give me the link, not before.
@@ -171,6 +172,7 @@ projects/           One folder per project, each with a README.md. The list is i
 images/             Every drawing, as SVG
   bench.svg         The main drawing, on the web page and in README.md
   logo.svg          The icon in the browser tab
+  social-card.svg   The picture people see when they share the page, with a PNG copy
   scribble.svg      The scribble through "someday" in the tagline
 fonts/              Barlow and Barlow Condensed, for the web page
 .github/ISSUE_TEMPLATE/   The two forms: idea.yml and pitch-a-demo.yml
@@ -185,13 +187,13 @@ Links to each part of the web page, for sharing. Add one to the end of https://f
 Keep these ids if you edit the page, even if a heading changes.
 
 
-HOW TO POST AN IDEA, A JOB, OR A DEMO
+HOW TO POST
 
 These are GitHub issues, which are posts people can reply to.
 
-Names, dates, places, and the look have shared threads, listed near the top. Use those first, so ideas land together.
+Hellos, offers to help, names, dates, places, and the look have shared threads, listed near the top. Use those first, so ideas land together.
 
-Any other idea, opinion, or job. Start the title with "How often:", "Plan:", "Hole:", "Tools:", "Project:", "Idea:", or "Helping:".
+Any other idea or opinion. Start the title with "How often:", "Plan:", "Hole:", "Tools:", "Project:", or "Idea:".
 https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
 
 A demo (2). Cover what it is, what works, what doesn't, and what I'd like help with. NEEDS is what I need on the night, such as power, a screen, or a big table.
@@ -202,7 +204,7 @@ If the link would be very long, give me the short link and the text to paste ins
 Useful links:
 - What people like most: https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc
 - What's new: https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20sort%3Aupdated-desc
-- People offering help: https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20Helping%20in%3Atitle
+- Who's here, and who's offering help: https://github.com/Fishers-Founders-United/bench-night/issues/5
 - Projects and demos: https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20label%3Ademo
 
 To follow along without posting: on the repository page, press "Watch," then "Custom," then "Releases." GitHub tells me only when there's real news, such as a date. That takes an account. Without one, I can check the web page.

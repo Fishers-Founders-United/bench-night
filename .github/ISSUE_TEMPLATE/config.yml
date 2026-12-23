@@ -1,1 +1,17 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Say hi, or offer to help
+    url: https://github.com/Fishers-Founders-United/bench-night/issues/5
+    about: New here? Start with a hello.
+  - name: Suggest a name
+    url: https://github.com/Fishers-Founders-United/bench-night/issues/1
+    about: Everyone's name ideas, in one place.
+  - name: Pick a date
+    url: https://github.com/Fishers-Founders-United/bench-night/issues/2
+    about: Which days and times could you really make?
+  - name: Suggest a place, or start one in your town
+    url: https://github.com/Fishers-Founders-United/bench-night/issues/3
+    about: It doesn't have to be only Fishers.
+  - name: Change the look
+    url: https://github.com/Fishers-Founders-United/bench-night/issues/4
+    about: Colors, fonts, logo, tagline, all of it.

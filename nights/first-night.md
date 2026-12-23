@@ -27,4 +27,4 @@
 - [ ] A hands-on activity
 - [ ] Food
 
-[Offer to help](../../../issues/new?template=idea.yml)
+[Say hi and offer a hand](../../../issues/5)

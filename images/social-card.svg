@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Bench Night. I'll finish it (someday, crossed out) Wednesday. Nothing's decided. Let's collab.</title>
+  <!-- The picture people see when they share the web page. Edit this file, then save a PNG copy (1200 by 630) as social-card.png,
+       because Facebook, Discord, and others can't show an SVG. -->
+  <style>
+    .mat { fill: #0f4a40 } .grid { stroke: #f3d35c; stroke-width: 1.5; opacity: .16 }
+    text { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 800 }
+    .name { fill: #f3d35c; font-size: 210px } .line { fill: #ffffff; font-size: 64px }
+    .tape { fill: #efe3bd } .note { fill: #14231f; font-size: 44px }
+    .scribble { fill: none; stroke: #f3d35c; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round }
+  </style>
+  <rect id="mat" class="mat" width="1200" height="630"/>
+  <path id="grid" class="grid" d="M100 0V630 M200 0V630 M300 0V630 M400 0V630 M500 0V630 M600 0V630 M700 0V630 M800 0V630 M900 0V630 M1000 0V630 M1100 0V630 M0 100H1200 M0 200H1200 M0 300H1200 M0 400H1200 M0 500H1200 M0 600H1200"/>
+  <text id="name" class="name" x="80" y="260">Bench Night</text>
+  <text id="tagline" class="line" x="84" y="372">I'll finish it</text>
+  <g id="someday" transform="translate(-24 0)"><text class="line" x="372" y="372">someday</text><path class="scribble" d="M362 362C440 344 520 338 590 342C520 352 440 362 384 374"/></g>
+  <text id="wednesday" class="line" x="580" y="372">Wednesday.</text>
+  <g id="label"><rect class="tape" x="80" y="446" width="700" height="96"/><text class="note" x="108" y="510">Nothing's decided. Not even the name.</text></g>
+</svg>
