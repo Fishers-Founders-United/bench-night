@@ -53,8 +53,6 @@ We need co-hosts, people to find demos, someone to lead an activity, food, setup
 
 You're welcome either way. You don't need a project, experience, or a GitHub account to come. Kids are welcome with a parent or guardian who stays with them.
 
-**Can't make it in person?** We'll video call you in on a massive projector screen. [Tell us you'd like to join that way](../../issues/5).
-
 To hear when a date is set, press **Watch** at the top of this page, then **Custom**, then **Releases**.
 
 ## Take it and run

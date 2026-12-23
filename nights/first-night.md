@@ -4,7 +4,6 @@
 
 - **When:** maybe Wednesday, January 27, 2027, 6:30 to 8:30 PM
 - **Where:** maybe Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana
-- **From far away:** by video call, on a massive projector screen. [Tell us you'd like to join that way](../../../issues/5)
 
 | Time | What happens |
 |---|---|
@@ -41,6 +40,5 @@ About six fit in 20 minutes:
 - [ ] RSVP page
 - [ ] A hands-on activity
 - [ ] Food
-- [ ] Someone to run the video call, and a test of the sound
 
 [Say hi and offer a hand](../../../issues/5)
