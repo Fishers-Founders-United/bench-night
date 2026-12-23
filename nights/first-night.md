@@ -25,7 +25,7 @@ Don't like this format? [Suggest another](../../../issues/new?template=idea.yml&
 
 About six fit in 20 minutes:
 
-1. **The Swapatron concept:** a free swap box for electronics parts. Shown by Shane, who'd love help building it. [More about it](../projects/swapatron)
+1. **The Swapatron concept:** a free swap box for electronics parts. Submitted by Shane. **Help wanted.** [More about it](../projects/swapatron)
 2. Open. [This could be you](../../../issues/new?template=pitch-a-demo.yml)
 3. Open. [Or you](../../../issues/new?template=pitch-a-demo.yml)
 4. Open
