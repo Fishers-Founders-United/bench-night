@@ -4,13 +4,13 @@
 
 | Question | Our first guess | Weigh in |
 |---|---|---|
-| What's it called? | Bench Night (working title) | [Suggest a name](../../issues/new?template=idea.yml&title=Name:%20) |
-| When is the first one? | Wednesday, January 27, 2027, 6:30 to 8:30 PM | [Pick a date](../../issues/new?template=idea.yml&title=Date:%20) |
-| Where? | Start at Indiana IoT Lab, 9059 Technology Lane, Fishers. It could move around, or run in more than one town | [Suggest a place](../../issues/new?template=idea.yml&title=Place:%20) |
+| What's it called? | Bench Night (working title) | [Suggest a name](../../issues/1) |
+| When is the first one? | Wednesday, January 27, 2027, 6:30 to 8:30 PM | [Pick a date](../../issues/2) |
+| Where? | Start at Indiana IoT Lab, 9059 Technology Lane, Fishers. It could move around, or run in more than one town | [Suggest a place](../../issues/3) |
 | How often? | Monthly. Try three, then see | [Say what you think](../../issues/new?template=idea.yml&title=How%20often:%20) |
 | What happens on the night? | [This sketch](nights/first-night.md) | [Change it](../../issues/new?template=idea.yml&title=Plan:%20) |
-| How does it look? | Green cutting mat, yellow, and white, with the Barlow font | [Redesign it](../../issues/new?template=idea.yml&title=Look:%20) |
-| What's the tagline? | I'll finish it ~~someday~~ Wednesday. | [Suggest a tagline](../../issues/new?template=idea.yml&title=Tagline:%20) |
+| How does it look? | Green cutting mat, yellow, and white, with the Barlow font | [Redesign it](../../issues/4) |
+| What's the tagline? | I'll finish it ~~someday~~ Wednesday. | [Suggest a tagline](../../issues/4) |
 | Where do we talk and sign up? | Luma for RSVPs, GitHub for the rest, and no chat server yet | [Suggest something else](../../issues/new?template=idea.yml&title=Tools:%20) |
 
 ## How something gets decided

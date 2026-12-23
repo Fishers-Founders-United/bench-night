@@ -14,7 +14,7 @@ Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and
 
 **Collaboration is the new competitive edge.** Take this idea, run it your way, and tell us what worked.
 
-**[Suggest a name](../../issues/new?template=idea.yml&title=Name:%20)** · **[Pick a date](../../issues/new?template=idea.yml&title=Date:%20)** · **[Redesign the page](../../issues/new?template=idea.yml&title=Look:%20)** · **[Share an idea](../../issues/new?template=idea.yml&title=Idea:%20)** · [See everything that's open](DECISIONS.md)
+**[Suggest a name](../../issues/1)** · **[Pick a date](../../issues/2)** · **[Redesign the page](../../issues/4)** · **[Share an idea](../../issues/new?template=idea.yml&title=Idea:%20)** · [See everything that's open](DECISIONS.md)
 
 ## Contribute
 
@@ -43,6 +43,11 @@ Our first guess is to try three nights, one a month, and keep going if people co
 | [Write the recap](../../issues/new?template=idea.yml&title=Helping:%20Write%20the%20recap) | Photos and a few lines, so people see what they missed |
 
 No time for a job? Come, and bring one person who has a half-finished project.
+
+## Vote, or just follow along
+
+- **Vote:** give a 👍 to any idea you like. [See what people like most](../../issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc).
+- **Hear only the big news:** press **Watch**, then **Custom**, then **Releases**. We'll post a release when a date is set, and GitHub will let you know.
 
 ## Or let your AI help
 

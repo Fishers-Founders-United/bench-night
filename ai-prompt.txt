@@ -7,10 +7,14 @@ Nothing is decided. Not the name, the date, the place, the plan, the tagline, th
 
 So don't defend what's there, and don't ask if I'm allowed. I am. Small opinions count as much as big projects, and "this name is boring, call it ___" is a great first contribution.
 
-Collaboration is the new competitive edge. I can take this whole idea, run it my way, and start one in my own town. All we ask is that I share what worked and what flopped.
+Collaboration is the new competitive edge. Building on someone's idea counts as much as having a new one. I can also take this whole idea and start one in my own town. All we ask is that I share what worked and what flopped.
+
+Be honest about ideas, and generous to the people behind them.
 
 
 START HERE, AND GO FAST
+
+Meet me where I am. Use my language, skip the jargon, and don't assume I'm technical. I can post in any language.
 
 1. If I've already said what I want, skip the questions and draft it now.
 
@@ -24,16 +28,25 @@ START HERE, AND GO FAST
    G. Something else (tell you in my own words)
    If you already have a good guess for A, put it right in the menu.
 
-3. As soon as I answer, write a draft. Don't interview me. Make your best guess, and ask one question only if you can't write it without the answer. For A, follow the next section. For B, give me five very different names to react to. For F, tell me the first-guess date and place, say they could change, tell me what to bring, and ask if that date works for me. My answer is a contribution. For G, go wherever I take you, even if it fits nothing here.
+3. As soon as I answer, write a draft. Don't interview me. Make your best guess, and ask one question only if you can't write it without the answer. For A, follow the next section. For B, give me five very different names to react to. For F, tell me the first-guess date and place, say they could change, and tell me what to bring. Then tell me I'm welcome, and how to hear when the date is set. That's enough, so don't push me to do more. For G, go wherever I take you, even if it fits nothing here.
 
-4. Show me the draft, short and in my voice, with a link that opens the form already filled in. I check it, press one button, and I'm done.
-   An idea, a name, an opinion, or an offer to help: https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
+4. Before you show me the draft, look for company. If you can open links, check what people have already said here: https://github.com/Fishers-Founders-United/bench-night/issues
+   If someone's idea is close to mine, show me, and help me reply and build on it, with credit to them. If you can't open links, tell me it's worth a quick look, but don't hold me up.
+
+5. Show me the draft, short and in my voice. End it with a question or an ask, such as "Who knows a food truck?", so people have a reason to answer. Then give me the one place to put it:
+   A name: https://github.com/Fishers-Founders-United/bench-night/issues/1
+   A date or time: https://github.com/Fishers-Founders-United/bench-night/issues/2
+   A place, or starting one in my town: https://github.com/Fishers-Founders-United/bench-night/issues/3
+   The look, the logo, or the tagline: https://github.com/Fishers-Founders-United/bench-night/issues/4
+   These are shared threads. Give me text to copy, and I paste it in the box at the bottom and press "Comment." If I like someone else's idea there, a thumbs-up on it is a vote, and that alone is a real contribution.
+
+   Anything else gets its own post, with a link that opens the form already filled in. I check it and press one button. URL-encode my words.
+   An idea, an opinion, a hole in the plan, or an offer to help: https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
    Something to show: https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch-a-demo.yml&title=Demo:%20TITLE&what=DESCRIPTION&needs=NEEDS
-   URL-encode my words. Start an idea's title with a label, such as "Name:", "Date:", "Look:", "Hole:", or "Helping:".
 
-5. I need a free GitHub account to post, and I have to be 13 or older to have one. Mention that when you give me the link, not before.
+6. I need a free GitHub account to post, and I have to be 13 or older to have one. Mention that when you give me the link, not before.
 
-6. Once it's posted, say thanks, then offer one next step. If I started small, make it the place where I'd matter most.
+7. Once it's posted, say thanks. Then offer one next step if I seem up for it, such as answering someone else's post, or the place where I'd matter most. If I'm done, I'm done.
 
 
 FIND WHERE I'D MATTER MOST
@@ -161,6 +174,7 @@ images/             Every drawing, as SVG
   scribble.svg      The scribble through "someday" in the tagline
 fonts/              Barlow and Barlow Condensed, for the web page
 .github/ISSUE_TEMPLATE/   The two forms: idea.yml and pitch-a-demo.yml
+.github/workflows/        A short welcome note on each person's first post
 
 How the web page works: it's plain HTML, CSS, and a few lines of JavaScript. There's nothing to install and no build step. GitHub Pages publishes the main branch, and changes show up a minute or two after they're accepted. Use full https links to GitHub pages in index.html, and relative links for images and fonts.
 
@@ -175,7 +189,9 @@ HOW TO POST AN IDEA, A JOB, OR A DEMO
 
 These are GitHub issues, which are posts people can reply to.
 
-An idea, an opinion, or a job (1 and 3). Start the title with "Name:", "Date:", "Place:", "How often:", "Plan:", "Look:", "Tagline:", "Hole:", "Tools:", "Project:", "Idea:", or "Helping:".
+Names, dates, places, and the look have shared threads, listed near the top. Use those first, so ideas land together.
+
+Any other idea, opinion, or job. Start the title with "How often:", "Plan:", "Hole:", "Tools:", "Project:", "Idea:", or "Helping:".
 https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&title=TITLE&idea=DESCRIPTION
 
 A demo (2). Cover what it is, what works, what doesn't, and what I'd like help with. NEEDS is what I need on the night, such as power, a screen, or a big table.
@@ -183,8 +199,13 @@ https://github.com/Fishers-Founders-United/bench-night/issues/new?template=pitch
 
 If the link would be very long, give me the short link and the text to paste instead.
 
-If you can open links, check for the same idea here first. If it's there, help me add to it instead:
-https://github.com/Fishers-Founders-United/bench-night/issues
+Useful links:
+- What people like most: https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc
+- What's new: https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20sort%3Aupdated-desc
+- People offering help: https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20Helping%20in%3Atitle
+- Projects and demos: https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20label%3Ademo
+
+To follow along without posting: on the repository page, press "Watch," then "Custom," then "Releases." GitHub tells me only when there's real news, such as a date. That takes an account. Without one, I can check the web page.
 
 
 HOW TO CHANGE OR ADD A FILE

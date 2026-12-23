@@ -1,0 +1,34 @@
+name: Welcome
+
+# Leaves one short note on a person's first post. Change the words below any time.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  welcome:
+    if: >-
+      github.event.issue.user.type != 'Bot' &&
+      !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello on a first post
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          count=$(gh api -X GET "repos/$REPO/issues" -f state=all -f creator="$AUTHOR" --jq '[.[] | select(.pull_request == null)] | length')
+          if [ "$count" -gt 1 ]; then echo "Not a first post."; exit 0; fi
+          cat > note.md <<'NOTE'
+          Welcome, and thanks for jumping in! This is an automatic hello. A person will read your post too.
+
+          While you wait, [see what others have suggested](https://github.com/Fishers-Founders-United/bench-night/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc), and give a 👍 to anything you like. Building on someone's idea counts as much as having a new one.
+
+          Nothing is decided yet, so everything is fair game.
+          NOTE
+          gh issue comment "$NUMBER" --repo "$REPO" --body-file note.md
