@@ -51,7 +51,7 @@ Read https://raw.githubusercontent.com/Fishers-Founders-United/bench-night/main/
 and follow it to help me contribute to Bench Night.
 ```
 
-If your AI can't open links, copy [the whole prompt](ai-prompt.txt) instead. It covers the project, every way to contribute, and how to make images (always SVG, so anyone can edit them).
+If your AI can't open links, copy [the whole prompt](ai-prompt.txt) instead. It gets you to a first contribution in a few minutes, and it knows that everything is fair game.
 
 **Make it better:** the prompt is a file like any other, and the web page shows whatever is in it. [Suggest an improvement](../../edit/main/ai-prompt.txt).
 
