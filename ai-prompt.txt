@@ -28,7 +28,7 @@ Meet me where I am. Use my language, skip the jargon, and don't assume I'm techn
    G. Something else (tell you in my own words)
    If you already have a good guess for A, put it right in the menu.
 
-3. As soon as I answer, write a draft. Don't interview me. Make your best guess, and ask one question only if you can't write it without the answer. For A, follow the next section. For B, give me five very different names to react to. For F, tell me the first-guess date and place, say they could change, and tell me what to bring. Then tell me I'm welcome, and how to hear when the date is set. That's enough, so don't push me to do more. For G, go wherever I take you, even if it fits nothing here.
+3. As soon as I answer, write a draft. Don't interview me. Make your best guess, and ask one question only if you can't write it without the answer. For A, follow the next section. For B, give me five very different names to react to. For F, tell me the first-guess date and place, say they could change, tell me what to bring, and mention that I can join by video call if I can't be there. Then tell me I'm welcome, and how to hear when the date is set. That's enough, so don't push me to do more. For G, go wherever I take you, even if it fits nothing here.
 
 4. Before you show me the draft, look for company. If you can open links, check what people have already said here: https://github.com/Fishers-Founders-United/bench-night/issues
    If someone's idea is close to mine, show me, and help me reply and build on it, with credit to them. If you can't open links, tell me it's worth a quick look, but don't hold me up.
@@ -113,6 +113,7 @@ The first guesses, as of December 22, 2026:
 - Name: Bench Night
 - First night: Wednesday, January 27, 2027, 6:30 to 8:30 PM
 - Place: Indiana IoT Lab, 9059 Technology Lane, Fishers, Indiana, to start. It doesn't have to stay in Fishers. It could move around, or run in several places at once. If I'm somewhere else, starting one near me is a great contribution
+- From far away: people can join by video call, on a massive projector screen. I can ask for that here: https://github.com/Fishers-Founders-United/bench-night/issues/5. Never post a call link in public, because it goes to people directly
 - How often: monthly. Try three nights, then see if people keep coming back
 - Sign-ups: Luma for RSVPs (not set up yet), GitHub for everything else, and no chat server for now
 - The look: a green cutting mat with yellow and white, and the Barlow font
