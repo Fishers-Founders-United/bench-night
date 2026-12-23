@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" role="img" aria-labelledby="title">
+  <title id="title">Bench Night. I'll finish it (someday, crossed out) Wednesday. Bring what you're building.</title>
+  <!-- Cover for a Discord event. Discord needs a PNG or JPG, so save a copy as discord-cover.png (1600 by 640).
+       There's no date on it, so it works for every night. Keep the words near the middle, because phones trim the edges. -->
+  <style>
+    .mat { fill: #0f4a40 } .grid { stroke: #f3d35c; stroke-width: 1.5; opacity: .16 }
+    text { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-weight: 800; text-anchor: middle }
+    .name { fill: #f3d35c; font-size: 230px } .line { fill: #ffffff; font-size: 72px }
+    .tape { fill: #efe3bd } .note { fill: #14231f; font-size: 46px }
+    .scribble { fill: none; stroke: #f3d35c; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round }
+  </style>
+  <rect id="mat" class="mat" width="1600" height="640"/>
+  <path id="grid" class="grid" d="M100 0V640 M200 0V640 M300 0V640 M400 0V640 M500 0V640 M600 0V640 M700 0V640 M800 0V640 M900 0V640 M1000 0V640 M1100 0V640 M1200 0V640 M1300 0V640 M1400 0V640 M1500 0V640 M0 100H1600 M0 200H1600 M0 300H1600 M0 400H1600 M0 500H1600 M0 600H1600"/>
+  <text id="name" class="name" x="800" y="260">Bench Night</text>
+  <g id="tagline">
+    <text class="line" x="800" y="386">I'll finish it <tspan id="someday">someday</tspan> Wednesday.</text>
+    <path id="scribble" class="scribble" d="M650 374C736 354 824 346 910 351C832 361 754 373 681 386"/>
+  </g>
+  <g id="label"><rect class="tape" x="510" y="452" width="580" height="94"/><text class="note" x="800" y="515">Bring what you're building</text></g>
+</svg>
