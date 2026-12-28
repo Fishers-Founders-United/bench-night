@@ -34,7 +34,7 @@ About six fit in 20 minutes:
 
 ## Still needed
 
-- [ ] A name
+- [x] A name
 - [ ] A date
 - [ ] Two co-hosts
 - [ ] RSVP page

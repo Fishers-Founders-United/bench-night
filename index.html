@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bench Night: a monthly night for people who make things, Fishers, Indiana</title>
+<title>The Unfinished Club: a monthly night for people who make things, Fishers, Indiana</title>
 <meta name="description" content="Show your next big thing, or the whizbang you'll finish someday. Dev boards, IoT, 3D printing, AI, radio, and science, once a month in Fishers, Indiana.">
 <meta property="og:url" content="https://fishers-founders-united.github.io/bench-night/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://fishers-founders-united.github.io/bench-night/images/social-card.png">
-<meta property="og:image:alt" content="Bench Night. I'll finish it Wednesday. Nothing's decided. Not even the name.">
+<meta property="og:image:alt" content="The Unfinished Club. I'll finish it Wednesday. We have a name. Help decide the rest.">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:title" content="Bench Night">
-<meta property="og:description" content="A new monthly night for people who make things. Nothing's decided, not even the name. Come help build it.">
+<meta property="og:title" content="The Unfinished Club">
+<meta property="og:description" content="A new monthly night for people who make things. We have a name, and the rest is up for grabs. Come help build it.">
 <link rel="icon" type="image/svg+xml" href="images/logo.svg">
 <style>
 @font-face{font-family:"Barlow Condensed";font-weight:800;src:url(fonts/barlow-condensed-800.woff2) format("woff2");font-display:swap}
@@ -33,7 +33,10 @@ main :focus-visible{outline-color:var(--mat)}
  background-size:100px 100px,100px 100px,20px 20px,20px 20px}
 .ruler{height:22px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 100px) 0 0/auto 22px repeat-x,repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 20px) 0 0/auto 10px repeat-x;border-top:1px solid var(--line)}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem 3rem;align-items:center;padding-block:4rem 4.5rem}
-h1{font-size:clamp(4.5rem,13vw,9.5rem);color:var(--line)}
+h1{font-size:clamp(4.25rem,11.5vw,8.25rem);color:var(--line)}
+.whole{white-space:nowrap}
+.un{position:relative;display:inline-block;color:#fff}
+.un::after{content:"";position:absolute;inset:.1em -.12em 0;background:url(images/scribble.svg) center/100% 60% no-repeat}
 .tagline{font:800 clamp(1.75rem,4.2vw,2.6rem)/1.1 "Barlow Condensed","Arial Narrow",sans-serif;margin:2.25rem 0 0}
 .tagline del{position:relative;display:inline-block;text-decoration:none}
 .tagline del::after{content:"";position:absolute;inset:0 -.15em;background:url(images/scribble.svg) center/100% 100% no-repeat}
@@ -99,21 +102,21 @@ footer p{margin:0 0 .35rem}
  </nav>
  <div class="wrap hero">
   <div>
-   <h1>Bench Night</h1>
+   <h1 aria-label="The Unfinished Club">The <span class="whole"><span class="un">Un</span>finished</span> Club</h1>
    <p class="tagline">I'll finish it <del>someday</del> Wednesday.</p>
    <p class="lead">Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish “someday.”</p>
    <p class="topics">Dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. One night a month in Fishers, Indiana.</p>
 
    <!-- NEXT NIGHT: change the date here, in README.md, and add a file in nights/. When Luma is live, uncomment the RSVP button below. -->
    <div class="next" id="collab">
-    <p class="date">Nothing's decided. Not even the name. Let's collab.</p>
-    <p>Everything is fair game: the name, the date, the plan, even the colors and fonts on this page. Our starting guess is Wednesday, January 27, 2027, 6:30 to 8:30 PM, at Indiana IoT Lab in Fishers. It could also move around, or run in more than one town. Change our minds.</p>
+    <p class="date">We have a name. Everything else is open. Let's collab.</p>
+    <p>No membership. Just show up with something unfinished. Everything is fair game: the date, the place, the plan, even the colors and fonts on this page. Our starting guess is Wednesday, January 27, 2027, 6:30 to 8:30 PM, at Indiana IoT Lab in Fishers. It could also move around, or run in more than one town. Change our minds.</p>
     <p><b>Collaboration is the new competitive edge.</b> Take this idea, run it your way, and tell us what worked.</p>
    </div>
    <div class="acts">
     <!-- <a class="btn main" href="LUMA-LINK">RSVP</a> -->
     <a class="btn main" href="https://github.com/Fishers-Founders-United/bench-night/issues/5">Say hi</a>
-    <a class="btn" href="https://github.com/Fishers-Founders-United/bench-night/issues/1">Suggest a name</a>
+    <a class="btn" href="https://github.com/Fishers-Founders-United/bench-night/issues/3">Suggest a place</a>
     <a class="btn" href="https://github.com/Fishers-Founders-United/bench-night/issues/2">Pick a date</a>
     <a class="btn" href="https://github.com/Fishers-Founders-United/bench-night/issues/4">Redesign this page</a>
     <a class="btn" href="https://github.com/Fishers-Founders-United/bench-night/issues/new?template=idea.yml&amp;title=Idea:%20">Share an idea</a>
@@ -177,7 +180,7 @@ footer p{margin:0 0 .35rem}
 </main>
 
 <footer><div class="wrap">
- <p>Bench Night is run by volunteers through <a href="https://github.com/Fishers-Founders-United">Fishers Founders United</a>.</p>
+ <p>The Unfinished Club is run by volunteers through <a href="https://github.com/Fishers-Founders-United">Fishers Founders United</a>.</p>
  <p><a href="https://github.com/Fishers-Founders-United/bench-night">Everything here is on GitHub</a>, and you can change it. <a href="https://github.com/Fishers-Founders-United/bench-night/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a></p>
 </div></footer>
 <script>

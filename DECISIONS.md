@@ -1,10 +1,9 @@
 # Decisions
 
-**Nothing is decided yet, and everything is fair game.** That includes anything not on this list. See something missing? [Tell us](../../issues/new?template=idea.yml&title=Hole:%20), or better, fill it. The guesses are only there to react to.
+**We have a name. Nothing else is decided yet, and everything is fair game.** That includes anything not on this list. See something missing? [Tell us](../../issues/new?template=idea.yml&title=Hole:%20), or better, fill it. The guesses are only there to react to.
 
 | Question | Our first guess | Weigh in |
 |---|---|---|
-| What's it called? | Bench Night (working title) | [Suggest a name](../../issues/1) |
 | When is the first one? | Wednesday, January 27, 2027, 6:30 to 8:30 PM | [Pick a date](../../issues/2) |
 | Where? | Start at Indiana IoT Lab, 9059 Technology Lane, Fishers. It could move around, or run in more than one town | [Suggest a place](../../issues/3) |
 | How often? | Monthly. Try three, then see | [Say what you think](../../issues/new?template=idea.yml&title=How%20often:%20) |
@@ -24,4 +23,4 @@
 
 ## Decided
 
-Nothing yet.
+- **The name: The ~~Un~~finished Club** (December 27, 2026). hoosierscanner suggested The Unfinished Club, because it welcomes people who haven't figured anything out yet. Shane scribbled out the "Un," because this is where things get finished. Everyone who weighed in liked it. Where a scribble won't work, write "The Unfinished Club." [See the thread](../../issues/1). It started out as Bench Night, so the web address still says that.

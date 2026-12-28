@@ -16,7 +16,7 @@ Every image here is an SVG: plain text that any AI, or any text editor, can chan
 2. Paste it into your AI with this:
 
 ```text
-Edit this SVG for Bench Night. I want to: DESCRIBE YOUR CHANGE
+Edit this SVG for The Unfinished Club. I want to: DESCRIBE YOUR CHANGE
 
 Change only what I asked for. Keep the viewBox, the group names, the comments,
 and the colors in the style block. Use plain shapes and paths only: no embedded

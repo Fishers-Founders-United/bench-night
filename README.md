@@ -1,4 +1,4 @@
-# Bench Night
+# The ~~Un~~finished Club
 
 <img src="images/bench.svg" width="360" alt="A circuit board, a handheld radio, a calibration cube, and a soldering iron on a cutting mat">
 
@@ -8,14 +8,15 @@
 
 We're starting a monthly night for people who make things: dev boards, Internet of Things, electronics, 3D printing, AI, amateur radio, and science. Come show the next big thing you're working on, or that confounding, Rube Goldberg-esque, non-working whizbang you've been wanting to finish "someday."
 
-**Nothing is decided. Not even the name.** Everything is fair game, and we'd love your help.
+**No membership. Just show up with something unfinished.**
+
+**We have a name, and nothing else is decided.** Everything is fair game, and we'd love your help.
 
 ## Jump in
 
 Pick any one. Most take about a minute.
 
 - 👋 **[Say hi](../../issues/5)** and tell us what you make
-- 💡 **[Suggest a name](../../issues/1)**
 - 📅 **[Pick a date](../../issues/2)**
 - 📍 **[Suggest a place](../../issues/3)**, or start one in your town
 - 🎨 **[Change the look](../../issues/4)**, right down to the colors and fonts
@@ -32,7 +33,7 @@ Paste this into any AI assistant that can open links. It will find a good fit fo
 
 ```text
 Read https://raw.githubusercontent.com/Fishers-Founders-United/bench-night/main/ai-prompt.txt
-and follow it to help me contribute to Bench Night.
+and follow it to help me contribute to The Unfinished Club.
 ```
 
 If yours can't open links, [copy the whole prompt from our web page](https://fishers-founders-united.github.io/bench-night/#ai). You always see the final version before anything is posted.

@@ -9,4 +9,4 @@
 - **Skip the sales pitch.** Showing what your company makes is fine. Selling at people isn't.
 - **No harassment, insults, or threats,** in person or online.
 
-If something is wrong at a Bench Night, tell an organizer. They can ask anyone to leave. Online, use GitHub's "Report content" link on the post.
+If something is wrong at The Unfinished Club, tell an organizer. They can ask anyone to leave. Online, use GitHub's "Report content" link on the post.
